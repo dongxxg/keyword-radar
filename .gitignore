@@ -14,3 +14,7 @@ keyword-radar/spike/fixtures/.tmp/
 # OS / 编辑器
 Thumbs.db
 .DS_Store
+
+# 本地产物
+.coverage
+.harness/
