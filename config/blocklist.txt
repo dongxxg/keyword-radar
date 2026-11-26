@@ -1,0 +1,8 @@
+# blocklist — 品牌词/人名过滤（方法论文档红线：商标与版权风险）
+# 每行一个关键词（大小写不敏感，采集前会做归一化比对）；以 # 开头为注释。
+# 入池（热搜榜 / related queries）与人工 watch add 均会检查此清单。
+
+# --- 示例（按需增删） ---
+# netflix
+# spotify
+# taylor swift

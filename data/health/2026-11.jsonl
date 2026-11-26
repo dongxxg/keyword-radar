@@ -1,0 +1,5 @@
+{"attempts": 1, "batch_id": "2026-11-26-001", "rows": 5, "status": "ok", "ts": "2026-11-26T08:26:33.196950+00:00"}
+{"attempts": 1, "batch_id": "2026-11-26-002", "rows": 4, "status": "ok", "ts": "2026-11-26T08:26:37.790806+00:00"}
+{"attempts": 1, "batch_id": "2026-11-26-001", "rows": 5, "status": "ok", "ts": "2026-11-26T08:30:17.546446+00:00"}
+{"attempts": 1, "batch_id": "2026-11-26-002", "rows": 2, "status": "ok", "ts": "2026-11-26T08:30:21.592680+00:00"}
+{"attempts": 0, "batch_id": "-", "channel": "google_trends", "detail": "error after 1 attempt(s): The request failed: Google returned a response with code 429", "status": "related_failed", "ts": "2026-11-26"}

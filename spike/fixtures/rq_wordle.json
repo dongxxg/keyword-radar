@@ -1,0 +1,206 @@
+{
+  "top": [
+    {
+      "query": "connections",
+      "value": 100
+    },
+    {
+      "query": "wordle connections",
+      "value": 99
+    },
+    {
+      "query": "wordle today",
+      "value": 73
+    },
+    {
+      "query": "wordle hint",
+      "value": 65
+    },
+    {
+      "query": "wordle nyt",
+      "value": 52
+    },
+    {
+      "query": "word",
+      "value": 35
+    },
+    {
+      "query": "strands",
+      "value": 33
+    },
+    {
+      "query": "wordle game",
+      "value": 26
+    },
+    {
+      "query": "krillion",
+      "value": 23
+    },
+    {
+      "query": "wordle answer",
+      "value": 22
+    },
+    {
+      "query": "unlimited wordle",
+      "value": 21
+    },
+    {
+      "query": "wordle hint today",
+      "value": 17
+    },
+    {
+      "query": "todays wordle",
+      "value": 16
+    },
+    {
+      "query": "connections nyt",
+      "value": 14
+    },
+    {
+      "query": "new york times wordle",
+      "value": 13
+    },
+    {
+      "query": "connections today",
+      "value": 13
+    },
+    {
+      "query": "wordle hints",
+      "value": 12
+    },
+    {
+      "query": "today's wordle",
+      "value": 10
+    },
+    {
+      "query": "spelling bee",
+      "value": 10
+    },
+    {
+      "query": "crossword",
+      "value": 9
+    },
+    {
+      "query": "5 letter words",
+      "value": 9
+    },
+    {
+      "query": "wordle today answer",
+      "value": 9
+    },
+    {
+      "query": "world",
+      "value": 7
+    },
+    {
+      "query": "quordle",
+      "value": 7
+    },
+    {
+      "query": "daily wordle",
+      "value": 6
+    }
+  ],
+  "rising": [
+    {
+      "query": "prate",
+      "value": 39050
+    },
+    {
+      "query": "loamy",
+      "value": 33500
+    },
+    {
+      "query": "galangal",
+      "value": 31400
+    },
+    {
+      "query": "pique",
+      "value": 27750
+    },
+    {
+      "query": "nettle",
+      "value": 22500
+    },
+    {
+      "query": "grist",
+      "value": 20500
+    },
+    {
+      "query": "patoot",
+      "value": 20250
+    },
+    {
+      "query": "dreck",
+      "value": 20150
+    },
+    {
+      "query": "maven",
+      "value": 18450
+    },
+    {
+      "query": "rheostats",
+      "value": 17950
+    },
+    {
+      "query": "hierophant",
+      "value": 17350
+    },
+    {
+      "query": "stuttgarter",
+      "value": 17300
+    },
+    {
+      "query": "modicum",
+      "value": 16550
+    },
+    {
+      "query": "karat",
+      "value": 16400
+    },
+    {
+      "query": "haberdasher",
+      "value": 16000
+    },
+    {
+      "query": "iota",
+      "value": 14050
+    },
+    {
+      "query": "woolens",
+      "value": 13200
+    },
+    {
+      "query": "diphthong",
+      "value": 12550
+    },
+    {
+      "query": "osiris",
+      "value": 12500
+    },
+    {
+      "query": "oberman",
+      "value": 12150
+    },
+    {
+      "query": "flatiron building",
+      "value": 11750
+    },
+    {
+      "query": "grist meaning",
+      "value": 11200
+    },
+    {
+      "query": "dreck meaning",
+      "value": 10550
+    },
+    {
+      "query": "cowslip",
+      "value": 10450
+    },
+    {
+      "query": "trib",
+      "value": 10350
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+keyword,days_present,observed_days,presence_rate,mean_ratio,first_ratio,last_ratio,trend_direction,persistence_score,rank
+chess,1,1,1.0,0.031915,0.031915,0.031915,flat,0.031915,1
+solitaire,1,1,1.0,0.021277,0.021277,0.021277,flat,0.021277,2
+mahjong,0,1,0.0,0.010638,0.010638,0.010638,flat,0.0,3
+snake game,0,1,0.0,0.0,0.0,0.0,flat,0.0,4
+sudoku,0,1,0.0,0.010638,0.010638,0.010638,flat,0.0,5

@@ -1,0 +1,6 @@
+keyword,index,ratio_to_anchor,rank,present,degraded,missing_batches
+chess,3,0.031915,1,True,False,
+solitaire,2,0.021277,2,True,False,
+mahjong,1,0.010638,3,False,False,
+sudoku,1,0.010638,4,False,False,
+snake game,0,0.0,5,False,False,
