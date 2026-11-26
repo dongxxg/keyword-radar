@@ -1,0 +1,42 @@
+# keyword-radar 每日采集（design.md D6：尽力而为）
+# GHA 共享出口 IP 被 Google 限流是高概率常态——失败不是 bug，本地手动运行为权威补数路径。
+# 数据完整性验收不依赖本 workflow。
+name: keyword-radar collect
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 06:17 UTC ≈ 美国清晨，避开整点高峰
+  workflow_dispatch: # 手动触发（补数入口）
+
+permissions:
+  contents: write # 数据 commit 回仓库
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180 # 批量 × 抖动间隔 + 重试余量；GHA 6h 限内留足缓冲
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install . # 仓库根即包根（根目录布局）
+
+      - name: Collect (partial 续采，幂等)
+        run: |
+          python -m kradar run --date "$(date -u +%F)" # run_date=当天，data_date 天然 T-1（评审 H1）
+
+      - name: Commit data back
+        run: |
+          git config user.name "kradar-bot"
+          git config user.email "kradar-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "data: collect $(date -u +%F)"
+            git push
+          fi
