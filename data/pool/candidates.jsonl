@@ -44,7 +44,7 @@
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "dinosaur game", "last_seen": "2026-11-28", "sources": ["related:snake game"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "duolingo", "last_seen": "2026-11-28", "sources": ["related:chess"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "free chess", "last_seen": "2026-11-28", "sources": ["related:chess"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "free games", "last_seen": "2026-11-28", "sources": ["related:snake game"]}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "free games", "last_seen": "2026-11-28", "sources": ["related:snake game"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "free mahjong games", "last_seen": "2026-11-28", "sources": ["related:mahjong"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "free online sudoku", "last_seen": "2026-11-28", "sources": ["related:sudoku"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "free solitaire game", "last_seen": "2026-11-28", "sources": ["related:solitaire"], "status": "dormant"}
@@ -114,7 +114,7 @@
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "snake google", "last_seen": "2026-11-28", "sources": ["related:snake game"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "snake io", "last_seen": "2026-11-28", "sources": ["related:snake game"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "snake the game", "last_seen": "2026-11-28", "sources": ["related:snake game"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "snakes", "last_seen": "2026-11-28", "sources": ["related:snake game"]}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "snakes", "last_seen": "2026-11-28", "sources": ["related:snake game"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "snale", "last_seen": "2026-11-28", "sources": ["related:snake game"], "status": "dormant"}
 {"first_seen": "2026-11-26", "keyword": "solitaire", "last_seen": "2026-11-26", "sources": ["manual"], "status": "watchlist"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "solitaire bliss", "last_seen": "2026-11-28", "sources": ["related:solitaire"], "status": "dormant"}

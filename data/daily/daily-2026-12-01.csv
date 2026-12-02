@@ -1,0 +1,11 @@
+keyword,index,ratio_to_anchor,rank,present,degraded,missing_batches
+games,39,0.481481,1,True,False,
+connections,7,0.08642,2,True,False,
+baseball,5,0.061728,3,True,False,
+chess,4,0.049383,4,True,False,
+solitaire,3,0.037037,5,True,False,
+free games,1,0.012346,6,False,False,
+mahjong,1,0.012346,7,False,False,
+snake game,1,0.012346,8,False,False,
+snakes,1,0.012346,9,False,False,
+sudoku,1,0.012346,10,False,False,

@@ -1,0 +1,11 @@
+keyword,days_present,observed_days,presence_rate,mean_ratio,first_ratio,last_ratio,trend_direction,persistence_score,rank
+games,1,1,1.0,0.481481,0.481481,0.481481,flat,0.481481,1
+connections,1,1,1.0,0.08642,0.08642,0.08642,flat,0.08642,2
+baseball,1,1,1.0,0.061728,0.061728,0.061728,flat,0.061728,3
+chess,1,1,1.0,0.049383,0.049383,0.049383,flat,0.049383,4
+solitaire,1,1,1.0,0.037037,0.037037,0.037037,flat,0.037037,5
+free games,0,1,0.0,0.012346,0.012346,0.012346,flat,0.0,6
+mahjong,0,1,0.0,0.012346,0.012346,0.012346,flat,0.0,7
+snake game,0,1,0.0,0.012346,0.012346,0.012346,flat,0.0,8
+snakes,0,1,0.0,0.012346,0.012346,0.012346,flat,0.0,9
+sudoku,0,1,0.0,0.012346,0.012346,0.012346,flat,0.0,10
