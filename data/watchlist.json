@@ -1,8 +1,17 @@
 {
   "queue": [],
   "words": {
+    "baseball": {
+      "promoted_on": "2026-12-04"
+    },
     "chess": {
       "promoted_on": "2026-11-26"
+    },
+    "connections": {
+      "promoted_on": "2026-12-04"
+    },
+    "games": {
+      "promoted_on": "2026-12-04"
     },
     "mahjong": {
       "promoted_on": "2026-11-26"
