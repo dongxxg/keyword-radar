@@ -127,3 +127,5 @@
 {"attempts": 1, "batch_id": "2026-12-07-040", "latency_ms": 540, "rows": 5, "status": "ok", "ts": "2026-12-07T19:52:20.582709+00:00"}
 {"attempts": 1, "batch_id": "2026-12-07-041", "latency_ms": 523, "rows": 5, "status": "ok", "ts": "2026-12-07T19:52:21.107233+00:00"}
 {"attempts": 1, "batch_id": "2026-12-07-042", "latency_ms": 569, "rows": 3, "status": "ok", "ts": "2026-12-07T19:52:21.677819+00:00"}
+{"attempts": 1, "batch_id": "2026-12-08-001", "latency_ms": 757, "rows": 5, "status": "ok", "ts": "2026-12-08T18:43:10.216931+00:00"}
+{"attempts": 1, "batch_id": "2026-12-08-002", "latency_ms": 498, "rows": 5, "status": "ok", "ts": "2026-12-08T18:43:10.716347+00:00"}

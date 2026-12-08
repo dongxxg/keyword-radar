@@ -1,11 +1,11 @@
 keyword,days_present,observed_days,presence_rate,mean_ratio,first_ratio,last_ratio,trend_direction,persistence_score,rank
-games,4,4,1.0,0.529733,0.481481,0.597826,rising,2.118932,1
-connections,4,4,1.0,0.065943,0.08642,0.054348,declining,0.263772,2
-baseball,4,4,1.0,0.056833,0.061728,0.043478,declining,0.227332,3
-chess,4,4,1.0,0.047728,0.049383,0.032609,declining,0.190912,4
-wordle,3,3,1.0,0.145152,0.2,0.108696,declining,0.435456,5
-nyt,3,3,1.0,0.041911,0.04,0.043478,flat,0.125733,6
-solitaire,3,4,0.75,0.024882,0.037037,0.021739,declining,0.074646,7
+games,5,5,1.0,0.52905,0.481481,0.526316,flat,2.64525,1
+connections,5,5,1.0,0.068544,0.08642,0.078947,flat,0.34272,2
+baseball,5,5,1.0,0.058624,0.061728,0.065789,flat,0.29312,3
+chess,5,5,1.0,0.05134,0.049383,0.065789,rising,0.2567,4
+solitaire,4,5,0.8,0.025169,0.037037,0.026316,declining,0.100676,5
+wordle,3,3,1.0,0.145152,0.2,0.108696,declining,0.435456,6
+nyt,3,3,1.0,0.041911,0.04,0.043478,flat,0.125733,7
 google games,1,3,0.333333,0.016957,0.04,0.01087,declining,0.016957,8
 2027 mahjong card,0,3,0.0,0.0,0.0,0.0,flat,0.0,9
 247 mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,10
@@ -84,7 +84,7 @@ killer sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,82
 klondike solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,83
 lego chess set,0,3,0.0,0.0,0.0,0.0,flat,0.0,84
 magnet chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,85
-mahjong,0,4,0.0,0.012658,0.012346,0.01087,flat,0.0,86
+mahjong,0,5,0.0,0.012758,0.012346,0.013158,flat,0.0,86
 mahjong accessories,0,3,0.0,0.0,0.0,0.0,flat,0.0,87
 mahjong bag,0,3,0.0,0.0,0.0,0.0,flat,0.0,88
 mahjong card,0,3,0.0,0.0,0.0,0.0,flat,0.0,89
@@ -126,7 +126,7 @@ pleasedontban chess com,0,3,0.0,0.0,0.0,0.0,flat,0.0,124
 pocket sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,125
 printable sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,126
 snake apple game,0,3,0.0,0.0,0.0,0.0,flat,0.0,127
-snake game,0,4,0.0,0.00642,0.012346,0.0,declining,0.0,128
+snake game,0,5,0.0,0.007767,0.012346,0.013158,flat,0.0,128
 snake game google doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,129
 snake game io,0,3,0.0,0.0,0.0,0.0,flat,0.0,130
 snake game online,0,3,0.0,0.0,0.0,0.0,flat,0.0,131
@@ -141,7 +141,7 @@ solitaire games free,0,3,0.0,0.0,0.0,0.0,flat,0.0,139
 solitaire google,0,3,0.0,0.0,0.0,0.0,flat,0.0,140
 solitaire ring,0,3,0.0,0.0,0.0,0.0,flat,0.0,141
 solitaire spider,0,3,0.0,0.0,0.0,0.0,flat,0.0,142
-sudoku,0,4,0.0,0.009137,0.012346,0.01087,flat,0.0,143
+sudoku,0,5,0.0,0.009941,0.012346,0.013158,flat,0.0,143
 sudoku 247,0,3,0.0,0.0,0.0,0.0,flat,0.0,144
 sudoku books,0,3,0.0,0.0,0.0,0.0,flat,0.0,145
 sudoku free online,0,3,0.0,0.0,0.0,0.0,flat,0.0,146

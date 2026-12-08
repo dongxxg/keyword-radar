@@ -1,0 +1,15 @@
+{
+  "anchor": "weather",
+  "batches_done": 2,
+  "batches_planned": 2,
+  "breaker_tripped": false,
+  "config_hash": "d9947e8fd48a23719164dafb99e08be8fab8fdc21059772cad55726de6edd4ca",
+  "date": "2026-12-08",
+  "done_batches": [
+    "2026-12-08-001",
+    "2026-12-08-002"
+  ],
+  "schema_version": 1,
+  "status": "complete",
+  "updated_at": "2026-12-08T18:43:10.716801+00:00"
+}
