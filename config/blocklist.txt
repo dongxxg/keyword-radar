@@ -1,8 +1,84 @@
 # blocklist — 品牌词/人名过滤（方法论文档红线：商标与版权风险）
-# 每行一个关键词（大小写不敏感，采集前会做归一化比对）；以 # 开头为注释。
+# 每行一个关键词（大小写不敏感，采集前会归一化比对）；以 # 开头为注释。
 # 入池（热搜榜 / related queries）与人工 watch add 均会检查此清单。
+# 匹配口径：归一化后全等（不做子串/变体匹配），新品牌变体需逐条补录。
+# 2026-12-08 首批：按现有池 213 词逐词清点，分组来源见各节注释。
 
-# --- 示例（按需增删） ---
-# netflix
-# spotify
-# taylor swift
+# --- 平台 / 媒体品牌 ---
+nyt
+nyt sudoku
+nytimes sudoku
+sudoku nytimes
+ny sudoku
+sudoku new york times
+sudoku new york times number puzzles — the new york times
+chinese translation of mahjong nyt
+chess.com
+chess com
+pleasedontban chess com
+duolingo
+chess duolingo
+duolingo chess
+aarp solitaire
+cool math games
+web sudoku
+krazydad sudoku
+la times sudoku
+funbrain chess
+
+# --- 游戏聚合站品牌 ---
+247 mahjong
+mahjong 247
+247 solitaire
+247 sudoku
+sudoku 247
+world of solitaire
+solitaire bliss
+bliss solitaire
+
+# --- 人名 / 个人品牌 ---
+bobby fischer
+bobby fischer i hate chess
+why did bobby fischer hate chess
+gotham chess
+mary benson mahjong tiles
+
+# --- 机构 / 赛事商标 ---
+fide chess world championship
+national mahjong league cards 2026
+
+# --- Google 商标系 ---
+# 注：google games 为当前最强信号词、已在池中；blocklist 只挡新增，存量处置另议。
+google games
+google game
+google games snake
+google game snake
+google snake
+google snake game
+google baseball
+google chess
+google doodle
+google doodle games
+snake google
+snake game google doodle
+solitaire google
+google solitaire full screen
+
+# --- 实体商品品牌 ---
+oh my mahjong
+oh my mahjong sale
+oh my mahjong warehouse sale
+costco mahjong set
+target mahjong
+target mahjong set
+maison lude mahjong set
+vita mahjong
+merit mahjong
+yellow mountain mahjong
+anders ruff mahjong
+lego chess set
+chess up
+
+# --- 商标游戏名 ---
+# wordle：NYT 注册商标且积极维权；当前第 2 信号词，存量数据不受影响，不同意删除本条即可。
+wordle
