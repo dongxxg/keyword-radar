@@ -1,9 +1,9 @@
 keyword,days_present,observed_days,presence_rate,mean_ratio,first_ratio,last_ratio,trend_direction,persistence_score,rank
-games,6,6,1.0,0.538311,0.481481,0.584615,rising,3.229866,1
-connections,6,6,1.0,0.072505,0.08642,0.092308,flat,0.43503,2
-baseball,6,6,1.0,0.061674,0.061728,0.076923,rising,0.370044,3
-chess,6,6,1.0,0.058168,0.049383,0.092308,rising,0.349008,4
-solitaire,5,6,0.833333,0.028666,0.037037,0.046154,rising,0.14333,5
+games,7,7,1.0,0.541496,0.481481,0.560606,flat,3.790472,1
+connections,7,7,1.0,0.072969,0.08642,0.075758,flat,0.510783,2
+baseball,7,7,1.0,0.065851,0.061728,0.090909,rising,0.460957,3
+chess,7,7,1.0,0.06501,0.049383,0.106061,rising,0.45507,4
+solitaire,6,7,0.857143,0.0289,0.037037,0.030303,flat,0.1734,5
 wordle,3,3,1.0,0.145152,0.2,0.108696,declining,0.435456,6
 nyt,3,3,1.0,0.041911,0.04,0.043478,flat,0.125733,7
 google games,1,3,0.333333,0.016957,0.04,0.01087,declining,0.016957,8
@@ -84,7 +84,7 @@ killer sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,82
 klondike solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,83
 lego chess set,0,3,0.0,0.0,0.0,0.0,flat,0.0,84
 magnet chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,85
-mahjong,0,6,0.0,0.013196,0.012346,0.015385,rising,0.0,86
+mahjong,0,7,0.0,0.013476,0.012346,0.015152,rising,0.0,86
 mahjong accessories,0,3,0.0,0.0,0.0,0.0,flat,0.0,87
 mahjong bag,0,3,0.0,0.0,0.0,0.0,flat,0.0,88
 mahjong card,0,3,0.0,0.0,0.0,0.0,flat,0.0,89
@@ -126,7 +126,7 @@ pleasedontban chess com,0,3,0.0,0.0,0.0,0.0,flat,0.0,124
 pocket sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,125
 printable sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,126
 snake apple game,0,3,0.0,0.0,0.0,0.0,flat,0.0,127
-snake game,0,6,0.0,0.009037,0.012346,0.015385,rising,0.0,128
+snake game,0,7,0.0,0.009911,0.012346,0.015152,rising,0.0,128
 snake game google doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,129
 snake game io,0,3,0.0,0.0,0.0,0.0,flat,0.0,130
 snake game online,0,3,0.0,0.0,0.0,0.0,flat,0.0,131
@@ -141,7 +141,7 @@ solitaire games free,0,3,0.0,0.0,0.0,0.0,flat,0.0,139
 solitaire google,0,3,0.0,0.0,0.0,0.0,flat,0.0,140
 solitaire ring,0,3,0.0,0.0,0.0,0.0,flat,0.0,141
 solitaire spider,0,3,0.0,0.0,0.0,0.0,flat,0.0,142
-sudoku,0,6,0.0,0.010849,0.012346,0.015385,rising,0.0,143
+sudoku,0,7,0.0,0.011463,0.012346,0.015152,rising,0.0,143
 sudoku 247,0,3,0.0,0.0,0.0,0.0,flat,0.0,144
 sudoku books,0,3,0.0,0.0,0.0,0.0,flat,0.0,145
 sudoku free online,0,3,0.0,0.0,0.0,0.0,flat,0.0,146
