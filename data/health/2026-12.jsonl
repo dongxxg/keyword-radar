@@ -301,3 +301,14 @@
 {"attempts": 1, "batch_id": "2026-12-17-010", "latency_ms": 727, "rows": 5, "status": "ok", "ts": "2026-12-17T13:23:27.965539+00:00"}
 {"attempts": 1, "batch_id": "2026-12-17-011", "latency_ms": 809, "rows": 5, "status": "ok", "ts": "2026-12-17T13:23:28.775868+00:00"}
 {"attempts": 1, "batch_id": "2026-12-17-012", "latency_ms": 722, "rows": 3, "status": "ok", "ts": "2026-12-17T13:23:29.498639+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-001", "latency_ms": 961, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:42.753033+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-002", "latency_ms": 966, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:43.720478+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-003", "latency_ms": 917, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:44.638538+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-004", "latency_ms": 944, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:45.583656+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-005", "latency_ms": 903, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:46.487551+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-006", "latency_ms": 946, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:47.434929+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-007", "latency_ms": 492, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:47.928136+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-008", "latency_ms": 755, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:48.684140+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-009", "latency_ms": 794, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:49.479763+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-010", "latency_ms": 928, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:50.408986+00:00"}
+{"attempts": 1, "batch_id": "2026-12-18-011", "latency_ms": 643, "rows": 5, "status": "ok", "ts": "2026-12-18T12:57:51.053236+00:00"}
