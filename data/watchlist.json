@@ -4,17 +4,29 @@
     "baseball": {
       "promoted_on": "2026-12-04"
     },
+    "basketball": {
+      "promoted_on": "2026-12-23"
+    },
     "chess": {
       "promoted_on": "2026-11-26"
     },
     "connections": {
       "promoted_on": "2026-12-04"
     },
+    "cool": {
+      "promoted_on": "2026-12-23"
+    },
     "cool games": {
       "promoted_on": "2026-12-18"
     },
     "crossword": {
       "promoted_on": "2026-12-17"
+    },
+    "football": {
+      "promoted_on": "2026-12-23"
+    },
+    "game": {
+      "promoted_on": "2026-12-23"
     },
     "games": {
       "promoted_on": "2026-12-04"
