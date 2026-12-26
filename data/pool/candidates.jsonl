@@ -60,7 +60,7 @@
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "belcher", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "best mahjong sets", "last_seen": "2026-12-13", "sources": ["related:mahjong"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "bliss solitaire", "last_seen": "2026-12-05", "sources": ["related:solitaire"], "status": "retired"}
-{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "blooket", "last_seen": "2026-12-20", "sources": ["related:math games"]}
+{"dormant_strikes": 2, "first_seen": "2026-12-20", "keyword": "blooket", "last_seen": "2026-12-20", "sources": ["related:math games"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "bobby fischer", "last_seen": "2026-12-20", "sources": ["related:chess"], "status": "retired"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "bobby fischer i hate chess", "last_seen": "2026-12-20", "sources": ["related:chess"], "status": "retired"}
 {"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "bowl games", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "dormant"}
@@ -215,7 +215,7 @@
 {"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "games on today", "last_seen": "2026-12-20", "sources": ["related:games today"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "games to play", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "dormant"}
 {"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "games today", "last_seen": "2026-12-20", "sources": ["related:games", "related:nfl games"], "status": "watchlist"}
-{"dormant_strikes": 0, "first_seen": "2026-12-20", "keyword": "games today nfl", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
+{"dormant_strikes": 0, "first_seen": "2026-12-20", "keyword": "games today nfl", "last_seen": "2026-12-20", "sources": ["related:nfl games"], "status": "watchlist"}
 {"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "geography krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "gifts for mahjong lovers", "last_seen": "2026-12-13", "sources": ["related:mahjong"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "google baseball", "last_seen": "2026-12-20", "sources": ["related:snake game"], "status": "retired"}
@@ -525,99 +525,99 @@
 {"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "squillion", "last_seen": "2026-12-20", "sources": ["related:krillion"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "steam free games december 11", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "strands", "last_seen": "2026-12-20", "sources": ["related:sudoku", "related:connections"], "status": "dormant"}
-{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "strands hint", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "pool"}
-{"dormant_strikes": 2, "first_seen": "2026-12-20", "keyword": "strands today", "last_seen": "2026-12-20", "sources": ["related:connections"]}
-{"dormant_strikes": 2, "first_seen": "2026-12-20", "keyword": "stuttgarter", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "strands hint", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "dormant"}
+{"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "strands today", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "dormant"}
+{"dormant_strikes": 3, "first_seen": "2026-12-20", "keyword": "stuttgarter", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "dormant"}
 {"first_seen": "2026-11-26", "keyword": "sudoku", "last_seen": "2026-11-26", "sources": ["manual"], "status": "watchlist"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "sudoku 247", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "retired"}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "sudoku book", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-12-05", "keyword": "sudoku books", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "sudoku coach", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "sudoku easy", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "sudoku extreme online free", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "sudoku book", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-12-05", "keyword": "sudoku books", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "sudoku coach", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-11-28", "keyword": "sudoku easy", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-12-20", "keyword": "sudoku extreme online free", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku free", "last_seen": "2026-11-28", "sources": ["related:sudoku"], "status": "dormant"}
-{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "sudoku free online", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "sudoku game", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "sudoku games", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "sudoku hard", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-11-28", "keyword": "sudoku free online", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-11-28", "keyword": "sudoku game", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "sudoku games", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "sudoku hard", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "sudoku how to play", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku medium", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku new york times", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "retired"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku new york times number puzzles — the new york times", "last_seen": "2026-12-05", "sources": ["related:sudoku"], "status": "retired"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "sudoku nyt", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku nytimes", "last_seen": "2026-11-28", "sources": ["related:sudoku"], "status": "retired"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "sudoku online", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "sudoku online", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku printable", "last_seen": "2026-11-28", "sources": ["related:sudoku"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "sudoku puzzle", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "sudoku puzzles", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "sudoku puzzles", "last_seen": "2026-12-20", "sources": ["related:sudoku"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "sudoku techniques", "last_seen": "2026-12-05", "sources": ["related:sudoku"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "suduko", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
-{"first_seen": "2026-12-20", "keyword": "sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "sunrise on the reaping cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "suduko", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "sunrise on the reaping cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "superhardalgebraproblems", "last_seen": "2026-12-05", "sources": ["related:chess"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "tapirs", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "tapirs", "last_seen": "2026-12-20", "sources": ["related:connections"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "target mahjong", "last_seen": "2026-11-28", "sources": ["related:mahjong"], "status": "retired"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "target mahjong set", "last_seen": "2026-12-13", "sources": ["related:mahjong"], "status": "retired"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "thanksgiving football games", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "pool"}
-{"first_seen": "2026-12-20", "keyword": "thanksgiving games nfl", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "thanksgiving football games", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "thanksgiving games nfl", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "thanksgiving mahjong", "last_seen": "2026-12-13", "sources": ["related:mahjong"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "the hunger games", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the hunger games cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the hunger games movie", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the hunger games movies", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "the hunger games sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"], "status": "pool"}
-{"first_seen": "2026-12-20", "keyword": "the hunger games sunrise on the reaping cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the hunger games sunrise on the reaping showtimes", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the hunger sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "the krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "the mahjong", "last_seen": "2026-12-20", "sources": ["related:mahjong"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "the hunger games", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger games cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger games movie", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger games movies", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "the hunger games sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger games sunrise on the reaping cast", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger games sunrise on the reaping showtimes", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the hunger sunrise on the reaping", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "the krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "the mahjong", "last_seen": "2026-12-20", "sources": ["related:mahjong"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "the snake game", "last_seen": "2026-12-13", "sources": ["related:snake game"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "tigris hunger games", "last_seen": "2026-12-20", "sources": ["related:games"]}
-{"first_seen": "2026-12-20", "keyword": "titus hunger games", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "todays connections", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "pool"}
-{"first_seen": "2026-12-20", "keyword": "todays nfl games", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "tigris hunger games", "last_seen": "2026-12-20", "sources": ["related:games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "titus hunger games", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "todays connections", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "todays nfl games", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "topps", "last_seen": "2026-12-13", "sources": ["related:baseball"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "topps baseball cards", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "topps chrome baseball 2026", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "topps baseball cards", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "topps chrome baseball 2026", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "topps chrome update baseball 2026", "last_seen": "2026-12-13", "sources": ["related:baseball"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "total chess world championship", "last_seen": "2026-12-13", "sources": ["related:chess"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "unblemished nyt crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "unblocked games", "last_seen": "2026-12-20", "sources": ["related:games", "related:snake game", "related:math games"]}
-{"first_seen": "2026-12-20", "keyword": "unkrillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
-{"first_seen": "2026-12-20", "keyword": "unlimited krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
-{"first_seen": "2026-12-20", "keyword": "usa crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
-{"first_seen": "2026-12-20", "keyword": "usa today crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "unblemished nyt crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "unblocked games", "last_seen": "2026-12-20", "sources": ["related:games", "related:snake game", "related:math games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "unkrillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "unlimited krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "usa crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "usa today crossword", "last_seen": "2026-12-20", "sources": ["related:crossword"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "vita mahjong", "last_seen": "2026-12-20", "sources": ["related:mahjong"], "status": "retired"}
-{"first_seen": "2026-12-20", "keyword": "volleyball games today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "volleyball games today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "web sudoku", "last_seen": "2026-12-13", "sources": ["related:sudoku"], "status": "retired"}
-{"first_seen": "2026-12-20", "keyword": "wellie hunger games", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"first_seen": "2026-12-20", "keyword": "what football games are on today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
-{"first_seen": "2026-12-20", "keyword": "what games are on today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "what is a lockout in baseball", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "wellie hunger games", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "what football games are on today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "what games are on today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "what is a lockout in baseball", "last_seen": "2026-12-20", "sources": ["related:baseball"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "what is chess pie", "last_seen": "2026-12-05", "sources": ["related:chess"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "what is krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
-{"dormant_strikes": 0, "first_seen": "2026-11-28", "keyword": "what is mahjong", "last_seen": "2026-12-20", "sources": ["related:mahjong"], "status": "pool"}
-{"first_seen": "2026-12-20", "keyword": "what is sudoku", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
-{"first_seen": "2026-12-20", "keyword": "what nfl games are on today", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "where to watch hunger games", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "what is krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
+{"dormant_strikes": 1, "first_seen": "2026-11-28", "keyword": "what is mahjong", "last_seen": "2026-12-20", "sources": ["related:mahjong"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "what is sudoku", "last_seen": "2026-12-20", "sources": ["related:sudoku"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "what nfl games are on today", "last_seen": "2026-12-20", "sources": ["related:nfl games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "where to watch hunger games", "last_seen": "2026-12-20", "sources": ["related:games"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "who is the best chess player in the world", "last_seen": "2026-11-28", "sources": ["related:chess"], "status": "dormant"}
-{"first_seen": "2026-12-20", "keyword": "why are there nfl games today", "last_seen": "2026-12-20", "sources": ["related:games today", "related:nfl games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "why are there nfl games today", "last_seen": "2026-12-20", "sources": ["related:games today", "related:nfl games"]}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "why did bobby fischer hate chess", "last_seen": "2026-12-20", "sources": ["related:chess"], "status": "retired"}
-{"first_seen": "2026-12-20", "keyword": "will there be another hunger games book", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "wiress hunger games", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"], "status": "pool"}
-{"first_seen": "2026-12-20", "keyword": "women's college basketball games today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
-{"first_seen": "2026-12-20", "keyword": "wonder woman foe", "last_seen": "2026-12-20", "sources": ["related:mahjong"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "will there be another hunger games book", "last_seen": "2026-12-20", "sources": ["related:hunger games"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "wiress hunger games", "last_seen": "2026-12-20", "sources": ["related:games", "related:hunger games"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "women's college basketball games today", "last_seen": "2026-12-20", "sources": ["related:games today"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "wonder woman foe", "last_seen": "2026-12-20", "sources": ["related:mahjong"]}
 {"dormant_strikes": 0, "first_seen": "2026-12-05", "keyword": "wordle", "last_seen": "2026-12-20", "sources": ["related:sudoku", "related:connections", "related:krillion"], "status": "retired"}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "wordle connections", "last_seen": "2026-12-20", "sources": ["related:connections"]}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "wordle hint", "last_seen": "2026-12-20", "sources": ["related:connections"]}
-{"first_seen": "2026-12-20", "keyword": "wordle hint today", "last_seen": "2026-12-20", "sources": ["related:connections"]}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "wordle nyt", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "pool"}
-{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "wordle today", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "wordle connections", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "wordle hint", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "wordle hint today", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "wordle nyt", "last_seen": "2026-12-20", "sources": ["related:connections"], "status": "pool"}
+{"dormant_strikes": 2, "first_seen": "2026-12-13", "keyword": "wordle today", "last_seen": "2026-12-20", "sources": ["related:connections"]}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "world chess", "last_seen": "2026-12-05", "sources": ["related:chess"], "status": "dormant"}
-{"dormant_strikes": 0, "first_seen": "2026-12-13", "keyword": "world chess championship", "last_seen": "2026-12-20", "sources": ["related:chess"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-13", "keyword": "world chess championship", "last_seen": "2026-12-20", "sources": ["related:chess"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-11-28", "keyword": "world of solitaire", "last_seen": "2026-12-20", "sources": ["related:solitaire"], "status": "retired"}
-{"dormant_strikes": 0, "first_seen": "2026-12-05", "keyword": "world solitaire", "last_seen": "2026-12-20", "sources": ["related:solitaire"], "status": "pool"}
+{"dormant_strikes": 1, "first_seen": "2026-12-05", "keyword": "world solitaire", "last_seen": "2026-12-20", "sources": ["related:solitaire"], "status": "pool"}
 {"dormant_strikes": 3, "first_seen": "2026-12-13", "keyword": "xavier taylor baseball accident", "last_seen": "2026-12-13", "sources": ["related:baseball"], "status": "dormant"}
 {"dormant_strikes": 3, "first_seen": "2026-12-05", "keyword": "yellow mountain mahjong", "last_seen": "2026-12-05", "sources": ["related:mahjong"], "status": "retired"}
-{"first_seen": "2026-12-20", "keyword": "zebra krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
-{"first_seen": "2026-12-20", "keyword": "zorro", "last_seen": "2026-12-20", "sources": ["related:connections"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "zebra krillion", "last_seen": "2026-12-20", "sources": ["related:krillion"]}
+{"dormant_strikes": 1, "first_seen": "2026-12-20", "keyword": "zorro", "last_seen": "2026-12-20", "sources": ["related:connections"]}
