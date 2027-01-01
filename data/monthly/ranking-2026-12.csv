@@ -1,750 +1,758 @@
 keyword,days_present,observed_days,presence_rate,mean_ratio,first_ratio,last_ratio,trend_direction,persistence_score,rank
-games,24,24,1.0,0.531748,0.481481,0.442857,flat,12.761952,1
-connections,24,24,1.0,0.062961,0.08642,0.071429,flat,1.511064,2
-chess,24,24,1.0,0.05942,0.049383,0.042857,flat,1.42608,3
-baseball,24,24,1.0,0.054329,0.061728,0.042857,declining,1.303896,4
-solitaire,19,24,0.791667,0.024639,0.037037,0.028571,declining,0.468141,5
-krillion,17,17,1.0,0.110019,0.105263,0.114286,flat,1.870323,6
-hunger games,17,17,1.0,0.048115,0.078947,0.057143,declining,0.817955,7
-crossword,17,17,1.0,0.037923,0.039474,0.042857,flat,0.644691,8
-nfl games,16,17,0.941176,0.108486,0.026316,0.057143,rising,1.735776,9
-games today,16,17,0.941176,0.096231,0.065789,0.057143,flat,1.539696,10
-game,11,11,1.0,0.802389,1.177419,0.671429,declining,8.826279,11
-football,11,11,1.0,0.523773,1.547619,0.428571,declining,5.761503,12
-basketball,11,11,1.0,0.224926,0.462687,0.271429,declining,2.474186,13
-cool,11,11,1.0,0.057479,0.074627,0.057143,declining,0.632269,14
-football today,10,11,0.909091,0.081505,0.19403,0.042857,declining,0.81505,15
-mini,8,8,1.0,0.153971,0.140845,0.157143,flat,1.231768,16
-roblox,8,8,1.0,0.125963,0.098592,0.142857,rising,1.007704,17
-games today nfl,8,11,0.727273,0.076999,0.059701,0.014286,declining,0.615992,18
-football games,5,10,0.5,0.030382,0.052632,0.028571,declining,0.15191,19
-math games,5,17,0.294118,0.009804,0.0,0.0,flat,0.04902,20
-cool games,5,17,0.294118,0.008946,0.0,0.0,flat,0.04473,21
-college football,4,4,1.0,0.072414,0.119403,0.071429,declining,0.289656,22
+games,25,25,1.0,0.531654,0.481481,0.529412,flat,13.29135,1
+connections,25,25,1.0,0.062795,0.08642,0.058824,declining,1.569875,2
+chess,25,25,1.0,0.058808,0.049383,0.044118,flat,1.4702,3
+baseball,25,25,1.0,0.05392,0.061728,0.044118,declining,1.348,4
+solitaire,20,25,0.8,0.02483,0.037037,0.029412,declining,0.4966,5
+krillion,18,18,1.0,0.109626,0.105263,0.102941,flat,1.973268,6
+hunger games,18,18,1.0,0.04871,0.078947,0.058824,declining,0.87678,7
+crossword,18,18,1.0,0.038267,0.039474,0.044118,flat,0.688806,8
+nfl games,17,18,0.944444,0.105727,0.026316,0.058824,rising,1.797359,9
+games today,17,18,0.944444,0.096604,0.065789,0.102941,rising,1.642268,10
+game,12,12,1.0,0.798023,1.177419,0.75,declining,9.576276,11
+football,12,12,1.0,0.553654,1.547619,0.882353,declining,6.643848,12
+basketball,12,12,1.0,0.229466,0.462687,0.279412,declining,2.753592,13
+cool,12,12,1.0,0.057591,0.074627,0.058824,declining,0.691092,14
+football today,11,12,0.916667,0.084517,0.19403,0.117647,declining,0.929687,15
+mini,9,9,1.0,0.154837,0.140845,0.161765,flat,1.393533,16
+roblox,9,9,1.0,0.129941,0.098592,0.161765,rising,1.169469,17
+games today nfl,9,12,0.75,0.073034,0.059701,0.029412,declining,0.657306,18
+football games,6,11,0.545455,0.034305,0.052632,0.073529,rising,0.20583,19
+college football,5,5,1.0,0.10499,0.119403,0.235294,rising,0.52495,20
+math games,5,18,0.277778,0.009259,0.0,0.0,flat,0.046295,21
+cool games,5,18,0.277778,0.008449,0.0,0.0,flat,0.042245,22
 scratch,4,4,1.0,0.024711,0.028169,0.025641,flat,0.098844,23
 snake,4,4,1.0,0.024711,0.028169,0.025641,flat,0.098844,24
-wordle,3,3,1.0,0.145152,0.2,0.108696,declining,0.435456,25
-nfl today,3,4,0.75,0.09686,0.028169,0.294872,rising,0.29058,26
-nyt,3,3,1.0,0.041911,0.04,0.043478,flat,0.125733,27
-nfl games today,3,8,0.375,0.037076,0.013158,0.205128,rising,0.111228,28
-college football today,3,9,0.333333,0.025182,0.104478,0.014286,declining,0.075546,29
-the hunger games,3,4,0.75,0.02372,0.025974,0.012821,declining,0.07116,30
-nba games,3,7,0.428571,0.021023,0.026316,0.051282,rising,0.063069,31
-football games today,3,10,0.3,0.018859,0.026316,0.014286,declining,0.056577,32
-blooket,3,8,0.375,0.017662,0.014925,0.0,declining,0.052986,33
-free games,3,12,0.25,0.017437,0.012346,0.014286,flat,0.052311,34
-strands,3,9,0.333333,0.017135,0.013158,0.010753,flat,0.051405,35
-mahjong,3,24,0.125,0.014818,0.012346,0.014286,flat,0.044454,36
-santa tracker,2,7,0.285714,0.074944,0.014085,0.0,declining,0.149888,37
-chiefs game,2,4,0.5,0.022413,0.014925,0.0,declining,0.044826,38
-bowl game,2,4,0.5,0.020782,0.029851,0.028571,flat,0.041564,39
-wordle hint,2,4,0.5,0.019874,0.025974,0.012821,declining,0.039748,40
-49ers game,2,4,0.5,0.015518,0.0,0.0,flat,0.031036,41
-college football games,2,8,0.25,0.01252,0.029851,0.014286,declining,0.02504,42
-lions game,1,1,1.0,0.071429,0.071429,0.071429,flat,0.071429,43
-google games,1,3,0.333333,0.016957,0.04,0.01087,declining,0.016957,44
-wordle connections,1,4,0.25,0.016627,0.012987,0.012821,flat,0.016627,45
-wordle today,1,5,0.2,0.016287,0.012987,0.014925,flat,0.016287,46
-cowboys game,1,4,0.25,0.015213,0.0,0.0,flat,0.015213,47
-bengals game,1,4,0.25,0.014359,0.044776,0.0,declining,0.014359,48
-unblocked games,1,4,0.25,0.013422,0.012987,0.0,declining,0.013422,49
-bills game,1,4,0.25,0.011194,0.044776,0.0,declining,0.011194,50
-christmas games,1,7,0.142857,0.010048,0.014925,0.0,declining,0.010048,51
-college games today,1,7,0.142857,0.008327,0.029851,0.0,declining,0.008327,52
-broncos game,1,4,0.25,0.007463,0.029851,0.0,declining,0.007463,53
-snake game,1,24,0.041667,0.006072,0.012346,0.0,declining,0.006072,54
-steam free games december 11,1,6,0.166667,0.004386,0.026316,0.0,declining,0.004386,55
-2026 mahjong card,0,3,0.0,0.0,0.0,0.0,flat,0.0,56
-2026 topps chrome update baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,57
-2026 topps chrome update baseball checklist,0,9,0.0,0.0,0.0,0.0,flat,0.0,58
-2027 mahjong card,0,9,0.0,0.0,0.0,0.0,flat,0.0,59
-24/7 sudoku,0,6,0.0,0.0,0.0,0.0,flat,0.0,60
-247 mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,61
-247 solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,62
-8 ball pool cool math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,63
-a2000 baseball glove,0,3,0.0,0.0,0.0,0.0,flat,0.0,64
-aarp solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,65
-acc championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,66
-adidas baseball cleats,0,6,0.0,0.0,0.0,0.0,flat,0.0,67
-alabama city crossword clue,0,3,0.0,0.0,0.0,0.0,flat,0.0,68
-alabama crimson tide football,0,3,0.0,0.0,0.0,0.0,flat,0.0,69
-alabama football,0,3,0.0,0.0,0.0,0.0,flat,0.0,70
-alice walker,0,3,0.0,0.0,0.0,0.0,flat,0.0,71
-alien gambit,0,6,0.0,0.0,0.0,0.0,flat,0.0,72
-american mahjong,0,12,0.0,0.0,0.0,0.0,flat,0.0,73
-american mahjong set,0,9,0.0,0.0,0.0,0.0,flat,0.0,74
-american vs chinese mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,75
-ampert hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,76
-anther,0,3,0.0,0.0,0.0,0.0,flat,0.0,77
-any college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,78
-any football games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,79
-any nfl games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,80
-are there any college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,81
-are there any football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,82
-are there any nfl games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,83
-are there any nfl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,84
-are there nfl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,85
-arkansas basketball,0,3,0.0,0.0,0.0,0.0,flat,0.0,86
-army football,0,3,0.0,0.004016,0.0,0.012048,rising,0.0,87
-army navy game,0,3,0.0,0.0,0.0,0.0,flat,0.0,88
-army navy game 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,89
-automatic mahjong table,0,6,0.0,0.0,0.0,0.0,flat,0.0,90
-ball recall,0,3,0.0,0.0,0.0,0.0,flat,0.0,91
-baseball 101,0,9,0.0,0.0,0.0,0.0,flat,0.0,92
-baseball bag,0,3,0.0,0.0,0.0,0.0,flat,0.0,93
-baseball bat,0,9,0.0,0.0,0.0,0.0,flat,0.0,94
-baseball bros,0,9,0.0,0.0,0.0,0.0,flat,0.0,95
-baseball cap,0,9,0.0,0.0,0.0,0.0,flat,0.0,96
-baseball caps,0,3,0.0,0.0,0.0,0.0,flat,0.0,97
-baseball card,0,3,0.0,0.0,0.0,0.0,flat,0.0,98
-baseball card shops near me,0,9,0.0,0.0,0.0,0.0,flat,0.0,99
-baseball cards,0,9,0.0,0.0,0.0,0.0,flat,0.0,100
-baseball cards near me,0,3,0.0,0.0,0.0,0.0,flat,0.0,101
-baseball cleats,0,9,0.0,0.0,0.0,0.0,flat,0.0,102
-baseball doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,103
-baseball drip,0,9,0.0,0.0,0.0,0.0,flat,0.0,104
-baseball field,0,6,0.0,0.0,0.0,0.0,flat,0.0,105
-baseball game,0,9,0.0,0.0,0.0,0.0,flat,0.0,106
-baseball game google,0,3,0.0,0.0,0.0,0.0,flat,0.0,107
-baseball games,0,9,0.0,0.0,0.0,0.0,flat,0.0,108
-baseball glove,0,9,0.0,0.0,0.0,0.0,flat,0.0,109
-baseball gloves,0,9,0.0,0.0,0.0,0.0,flat,0.0,110
-baseball google,0,9,0.0,0.0,0.0,0.0,flat,0.0,111
-baseball google game,0,3,0.0,0.0,0.0,0.0,flat,0.0,112
-baseball hall of fame,0,3,0.0,0.0,0.0,0.0,flat,0.0,113
-baseball hat,0,6,0.0,0.0,0.0,0.0,flat,0.0,114
-baseball hats,0,9,0.0,0.0,0.0,0.0,flat,0.0,115
-baseball krillion,0,9,0.0,0.0,0.0,0.0,flat,0.0,116
-baseball lifestyle,0,9,0.0,0.0,0.0,0.0,flat,0.0,117
-baseball lifestyle 101,0,9,0.0,0.0,0.0,0.0,flat,0.0,118
-baseball lifestyle crocs,0,3,0.0,0.0,0.0,0.0,flat,0.0,119
-baseball lockout,0,9,0.0,0.0,0.0,0.0,flat,0.0,120
-baseball lockout news,0,3,0.0,0.0,0.0,0.0,flat,0.0,121
-baseball projector game,0,6,0.0,0.0,0.0,0.0,flat,0.0,122
-baseball savant,0,3,0.0,0.0,0.0,0.0,flat,0.0,123
-baseball season,0,3,0.0,0.0,0.0,0.0,flat,0.0,124
-baseball strike,0,6,0.0,0.0,0.0,0.0,flat,0.0,125
-baseball teams,0,9,0.0,0.0,0.0,0.0,flat,0.0,126
-baseball tee,0,6,0.0,0.0,0.0,0.0,flat,0.0,127
-basketball games,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,128
-basketball games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,129
-basketball hoop,0,3,0.0,0.0,0.0,0.0,flat,0.0,130
-basketball shoes,0,3,0.0,0.0,0.0,0.0,flat,0.0,131
-be cool,0,3,0.0,0.0,0.0,0.0,flat,0.0,132
-bears game,0,3,0.0,0.009194,0.014925,0.0,declining,0.0,133
-beast games season 3,0,3,0.0,0.0,0.0,0.0,flat,0.0,134
-belcher,0,6,0.0,0.0,0.0,0.0,flat,0.0,135
-best mahjong sets,0,3,0.0,0.0,0.0,0.0,flat,0.0,136
-big 10 championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,137
-big 12 championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,138
-big ten championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,139
-bills game today,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,140
-bliss solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,141
-bobby fischer,0,3,0.0,0.0,0.0,0.0,flat,0.0,142
-bobby fischer i hate chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,143
-bowl game schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,144
-bowl games,0,6,0.0,0.009093,0.014925,0.012048,flat,0.0,145
-bowl games 2026,0,9,0.0,0.0,0.0,0.0,flat,0.0,146
-bowl games today,0,6,0.0,0.002488,0.0,0.0,flat,0.0,147
-broncos game today,0,3,0.0,0.0,0.0,0.0,flat,0.0,148
-buffalo bills game,0,3,0.0,0.0,0.0,0.0,flat,0.0,149
-bullpen baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,150
-byu football,0,3,0.0,0.0,0.0,0.0,flat,0.0,151
-calder sculpture,0,3,0.0,0.0,0.0,0.0,flat,0.0,152
-can you play mahjong with 2 people,0,3,0.0,0.0,0.0,0.0,flat,0.0,153
-can you play mahjong with two people,0,6,0.0,0.0,0.0,0.0,flat,0.0,154
-candide,0,6,0.0,0.0,0.0,0.0,flat,0.0,155
-cato hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,156
-cfp bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,157
-cfp first round game,0,6,0.0,0.004802,0.014925,0.0,declining,0.0,158
-cfp games,0,6,0.0,0.004802,0.014925,0.0,declining,0.0,159
-cfp games today,0,6,0.0,0.002488,0.014925,0.0,declining,0.0,160
-character flaw nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,161
-chess ai,0,12,0.0,0.0,0.0,0.0,flat,0.0,162
-chess board,0,12,0.0,0.0,0.0,0.0,flat,0.0,163
-chess bot,0,12,0.0,0.0,0.0,0.0,flat,0.0,164
-chess championship,0,12,0.0,0.0,0.0,0.0,flat,0.0,165
-chess championship 2026,0,12,0.0,0.0,0.0,0.0,flat,0.0,166
-chess cheater,0,6,0.0,0.0,0.0,0.0,flat,0.0,167
-chess com,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,168
-chess cool math games,0,6,0.0,0.0,0.0,0.0,flat,0.0,169
-chess game,0,12,0.0,0.0,0.0,0.0,flat,0.0,170
-chess games,0,12,0.0,0.0,0.0,0.0,flat,0.0,171
-chess kids,0,12,0.0,0.0,0.0,0.0,flat,0.0,172
-chess online,0,6,0.0,0.0,0.0,0.0,flat,0.0,173
-chess openings,0,12,0.0,0.0,0.0,0.0,flat,0.0,174
-chess pie,0,12,0.0,0.0,0.0,0.0,flat,0.0,175
-chess pie recipe,0,9,0.0,0.0,0.0,0.0,flat,0.0,176
-chess pieces,0,12,0.0,0.0,0.0,0.0,flat,0.0,177
-chess rankings,0,6,0.0,0.0,0.0,0.0,flat,0.0,178
-chess set,0,12,0.0,0.0,0.0,0.0,flat,0.0,179
-chess setup,0,6,0.0,0.0,0.0,0.0,flat,0.0,180
-chess world,0,9,0.0,0.0,0.0,0.0,flat,0.0,181
-chess world championship,0,9,0.0,0.0,0.0,0.0,flat,0.0,182
-chess world championship 2026,0,12,0.0,0.0,0.0,0.0,flat,0.0,183
-chess.com,0,3,0.0,0.0,0.0,0.0,flat,0.0,184
-chinese mahjong,0,12,0.0,0.0,0.0,0.0,flat,0.0,185
-chinese mahjong rules,0,3,0.0,0.0,0.0,0.0,flat,0.0,186
-chinese mahjong set,0,6,0.0,0.0,0.0,0.0,flat,0.0,187
-chivas game,0,3,0.0,0.0,0.0,0.0,flat,0.0,188
-chocolate chess pie,0,9,0.0,0.0,0.0,0.0,flat,0.0,189
-chocolate chess pie recipe,0,9,0.0,0.0,0.0,0.0,flat,0.0,190
-christmas crossword,0,6,0.0,0.0,0.0,0.0,flat,0.0,191
-christmas crossword puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,192
-christmas day nfl games,0,6,0.0,0.0,0.0,0.0,flat,0.0,193
-christmas eve nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,194
-christmas mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,195
-christmas nfl games 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,196
-classic solitaire,0,12,0.0,0.0,0.0,0.0,flat,0.0,197
-classroom games,0,6,0.0,0.0,0.0,0.0,flat,0.0,198
-coddy chess,0,9,0.0,0.0,0.0,0.0,flat,0.0,199
-college basketball,0,3,0.0,0.01321,0.014925,0.012048,flat,0.0,200
-college basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,201
-college bowl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,202
-college football bowl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,203
-college football bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,204
-college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,205
-college football games on tv today,0,3,0.0,0.0,0.0,0.0,flat,0.0,206
-college football games today,0,6,0.0,0.004975,0.014925,0.0,declining,0.0,207
-college football on today,0,3,0.0,0.0,0.0,0.0,flat,0.0,208
-college football playoff,0,3,0.0,0.0,0.0,0.0,flat,0.0,209
-college football playoff bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,210
-college football playoff games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,211
-college football playoff schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,212
-college football playoffs,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,213
-college football playoffs bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,214
-college football schedule today,0,3,0.0,0.0,0.0,0.0,flat,0.0,215
-college football scores,0,3,0.0,0.0,0.0,0.0,flat,0.0,216
-college football scores today,0,3,0.0,0.0,0.0,0.0,flat,0.0,217
-college football today playoffs,0,3,0.0,0.0,0.0,0.0,flat,0.0,218
-conclude crossword clue,0,3,0.0,0.0,0.0,0.0,flat,0.0,219
-connections academy,0,3,0.0,0.0,0.0,0.0,flat,0.0,220
-connections answer,0,3,0.0,0.0,0.0,0.0,flat,0.0,221
-connections answers,0,9,0.0,0.0,0.0,0.0,flat,0.0,222
-connections answers today,0,3,0.0,0.0,0.0,0.0,flat,0.0,223
-connections game,0,9,0.0,0.0,0.0,0.0,flat,0.0,224
-connections hint,0,9,0.0,0.012882,0.013158,0.012048,flat,0.0,225
-connections hint today,0,9,0.0,0.001658,0.0,0.0,flat,0.0,226
-connections hints,0,9,0.0,0.0,0.0,0.0,flat,0.0,227
-connections hints today,0,9,0.0,0.0,0.0,0.0,flat,0.0,228
-connections nyt,0,6,0.0,0.012575,0.013158,0.012048,flat,0.0,229
-connections sports,0,3,0.0,0.0,0.0,0.0,flat,0.0,230
-connections today,0,9,0.0,0.011223,0.013158,0.012048,flat,0.0,231
-cool cars,0,3,0.0,0.0,0.0,0.0,flat,0.0,232
-cool christmas gifts,0,3,0.0,0.0,0.0,0.0,flat,0.0,233
-cool colors,0,3,0.0,0.0,0.0,0.0,flat,0.0,234
-cool dog gta 6,0,3,0.0,0.0,0.0,0.0,flat,0.0,235
-cool gifts,0,3,0.0,0.0,0.0,0.0,flat,0.0,236
-cool gifts for men,0,3,0.0,0.0,0.0,0.0,flat,0.0,237
-cool grey 11,0,3,0.0,0.0,0.0,0.0,flat,0.0,238
-cool hoodies,0,3,0.0,0.0,0.0,0.0,flat,0.0,239
-cool lighters,0,3,0.0,0.0,0.0,0.0,flat,0.0,240
-cool math,0,6,0.0,0.002008,0.0,0.0,flat,0.0,241
-cool math chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,242
-cool math game,0,3,0.0,0.0,0.0,0.0,flat,0.0,243
-cool math games chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,244
-cool math games run,0,6,0.0,0.0,0.0,0.0,flat,0.0,245
-cool math games run 3,0,3,0.0,0.0,0.0,0.0,flat,0.0,246
-cool mist humidifier,0,3,0.0,0.0,0.0,0.0,flat,0.0,247
-cool pictures,0,3,0.0,0.0,0.0,0.0,flat,0.0,248
-cool springs galleria,0,3,0.0,0.0,0.0,0.0,flat,0.0,249
-cool springs mall,0,3,0.0,0.0,0.0,0.0,flat,0.0,250
-cool stuff,0,3,0.0,0.0,0.0,0.0,flat,0.0,251
-cool wallpapers,0,3,0.0,0.0,0.0,0.0,flat,0.0,252
-cool water cologne,0,3,0.0,0.0,0.0,0.0,flat,0.0,253
-cool whip,0,3,0.0,0.0,0.0,0.0,flat,0.0,254
-cool whip cookies,0,3,0.0,0.0,0.0,0.0,flat,0.0,255
-cool words,0,3,0.0,0.0,0.0,0.0,flat,0.0,256
-cool world,0,3,0.0,0.0,0.0,0.0,flat,0.0,257
-coolmath,0,3,0.0,0.0,0.0,0.0,flat,0.0,258
-costco mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,259
-crazy games,0,6,0.0,0.010465,0.013158,0.012048,flat,0.0,260
-crazy math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,261
-crossword clue,0,6,0.0,0.013353,0.014925,0.012048,flat,0.0,262
-crossword free,0,3,0.0,0.0,0.0,0.0,flat,0.0,263
-crossword mini,0,3,0.0,0.0,0.0,0.0,flat,0.0,264
-crossword puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,265
-crossword puzzles,0,6,0.0,0.0,0.0,0.0,flat,0.0,266
-crossword washington post,0,3,0.0,0.0,0.0,0.0,flat,0.0,267
-crowdict,0,3,0.0,0.0,0.0,0.0,flat,0.0,268
-cute mahjong set,0,9,0.0,0.0,0.0,0.0,flat,0.0,269
-daily crossword,0,6,0.0,0.0,0.0,0.0,flat,0.0,270
-daily krillion,0,6,0.0,0.0,0.0,0.0,flat,0.0,271
-daily sudoku,0,12,0.0,0.0,0.0,0.0,flat,0.0,272
-dc baseball team,0,2,0.0,0.0,0.0,0.0,flat,0.0,273
-delisted games,0,8,0.0,0.0,0.0,0.0,flat,0.0,274
-dinosaur game,0,8,0.0,0.0,0.0,0.0,flat,0.0,275
-district 4 hunger games,0,2,0.0,0.0,0.0,0.0,flat,0.0,276
-district 5 hunger games,0,2,0.0,0.0,0.0,0.0,flat,0.0,277
-district 6 hunger games,0,5,0.0,0.0,0.0,0.0,flat,0.0,278
-diy website crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,279
-doodle,0,3,0.0,0.011939,0.013158,0.012658,flat,0.0,280
-doodle baseball,0,5,0.0,0.0,0.0,0.0,flat,0.0,281
-doomscrolling krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,282
-drug of forgetfulness crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,283
-duke basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,284
-duolingo,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,285
-duolingo chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,286
-eagles game,0,2,0.0,0.0,0.0,0.0,flat,0.0,287
-easy sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,288
-easy sudoku puzzles,0,5,0.0,0.0,0.0,0.0,flat,0.0,289
-epic games,0,5,0.0,0.009898,0.013158,0.014286,flat,0.0,290
-esquire,0,3,0.0,0.0,0.0,0.0,flat,0.0,291
-explain the origin and meaning of the krillion phrase and meme,0,3,0.0,0.0,0.0,0.0,flat,0.0,292
-fantasy football,0,2,0.0,0.013167,0.012048,0.014286,flat,0.0,293
-fide chess world championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,294
-florida basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,295
-football game today,0,2,0.0,0.0,0.0,0.0,flat,0.0,296
-football games on today,0,5,0.0,0.002985,0.014925,0.0,declining,0.0,297
-football games today college,0,5,0.0,0.002985,0.014925,0.0,declining,0.0,298
-football games today nfl,0,4,0.0,0.003731,0.014925,0.0,declining,0.0,299
-football games today on tv,0,4,0.0,0.0,0.0,0.0,flat,0.0,300
-football krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,301
-football on today,0,1,0.0,0.0,0.0,0.0,flat,0.0,302
-football on tv today,0,1,0.0,0.0,0.0,0.0,flat,0.0,303
-football schedule today,0,1,0.0,0.0,0.0,0.0,flat,0.0,304
-football scores,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,305
-football scores today,0,1,0.0,0.0,0.0,0.0,flat,0.0,306
-football today college,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,307
-football today nfl,0,1,0.0,0.0,0.0,0.0,flat,0.0,308
-football tonight,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,309
-fortillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,310
-fortnite krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,311
-four are built in a game of mahjong,0,4,0.0,0.0,0.0,0.0,flat,0.0,312
-frat krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,313
-free chess,0,10,0.0,0.0,0.0,0.0,flat,0.0,314
-free classic solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,315
-free crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,316
-free crossword puzzles,0,4,0.0,0.0,0.0,0.0,flat,0.0,317
-free mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,318
-free mahjong online,0,1,0.0,0.0,0.0,0.0,flat,0.0,319
-free math games,0,4,0.0,0.0,0.0,0.0,flat,0.0,320
-free online mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,321
-free online solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,322
-free online sudoku,0,4,0.0,0.0,0.0,0.0,flat,0.0,323
-free solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,324
-free solitaire game,0,6,0.0,0.0,0.0,0.0,flat,0.0,325
-free solitaire games,0,3,0.0,0.0,0.0,0.0,flat,0.0,326
-free spider solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,327
-free sudoku,0,10,0.0,0.0,0.0,0.0,flat,0.0,328
-freecell,0,7,0.0,0.0,0.0,0.0,flat,0.0,329
-freecell solitaire,0,10,0.0,0.0,0.0,0.0,flat,0.0,330
-french kings crossword,0,4,0.0,0.0,0.0,0.0,flat,0.0,331
-friday nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,332
-frye,0,4,0.0,0.0,0.0,0.0,flat,0.0,333
-frye definition,0,4,0.0,0.0,0.0,0.0,flat,0.0,334
-frye meaning,0,4,0.0,0.0,0.0,0.0,flat,0.0,335
-fun games,0,1,0.0,0.0,0.0,0.0,flat,0.0,336
-fun math games,0,4,0.0,0.0,0.0,0.0,flat,0.0,337
-funbrain chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,338
-game 9 world chess championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,339
-game awards,0,1,0.0,0.0,0.0,0.0,flat,0.0,340
-game awards 2026,0,1,0.0,0.0,0.0,0.0,flat,0.0,341
-game of the year 2026,0,1,0.0,0.0,0.0,0.0,flat,0.0,342
-game of thrones,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,343
-games like krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,344
-games on today,0,4,0.0,0.007505,0.016129,0.0,declining,0.0,345
-games to play,0,7,0.0,0.013188,0.013158,0.014286,flat,0.0,346
-games today football,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,347
-geography krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,348
-georgia football,0,1,0.0,0.0,0.0,0.0,flat,0.0,349
-georgia southern football,0,1,0.0,0.0,0.0,0.0,flat,0.0,350
-gifts for mahjong lovers,0,4,0.0,0.0,0.0,0.0,flat,0.0,351
-glimmer hunger games,0,1,0.0,0.0,0.0,0.0,flat,0.0,352
-google baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,353
-google baseball doodle,0,4,0.0,0.0,0.0,0.0,flat,0.0,354
-google baseball game,0,6,0.0,0.0,0.0,0.0,flat,0.0,355
-google chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,356
-google doodle,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,357
-google doodle baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,358
-google doodle games,0,3,0.0,0.0,0.0,0.0,flat,0.0,359
-google doodle snake game,0,3,0.0,0.0,0.0,0.0,flat,0.0,360
-google game,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,361
-google game snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,362
-google games baseball,0,4,0.0,0.0,0.0,0.0,flat,0.0,363
-google games snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,364
-google snake,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,365
-google snake game play,0,1,0.0,0.0,0.0,0.0,flat,0.0,366
-google solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,367
-google solitaire full screen,0,3,0.0,0.0,0.0,0.0,flat,0.0,368
-gotham chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,369
-great minds,0,4,0.0,0.0,0.0,0.0,flat,0.0,370
-hard sudoku,0,4,0.0,0.0,0.0,0.0,flat,0.0,371
-harry potter chess set,0,6,0.0,0.0,0.0,0.0,flat,0.0,372
-hatred nyt crossword,0,4,0.0,0.0,0.0,0.0,flat,0.0,373
-haymitch,0,6,0.0,0.0,0.0,0.0,flat,0.0,374
-haymitch hunger games,0,4,0.0,0.0,0.0,0.0,flat,0.0,375
-hierophant,0,3,0.0,0.0,0.0,0.0,flat,0.0,376
-hints for connections,0,7,0.0,0.0,0.0,0.0,flat,0.0,377
-hooda math,0,3,0.0,0.0,0.0,0.0,flat,0.0,378
-hooda math games,0,4,0.0,0.0,0.0,0.0,flat,0.0,379
-how long is hunger games sunrise on the reaping,0,3,0.0,0.0,0.0,0.0,flat,0.0,380
-how long is the hunger games movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,381
-how long is the new hunger games movie,0,6,0.0,0.0,0.0,0.0,flat,0.0,382
-how many hunger games movies are there,0,6,0.0,0.0,0.0,0.0,flat,0.0,383
-how to play chess,0,10,0.0,0.0,0.0,0.0,flat,0.0,384
-how to play mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,385
-how to play mahjong with 2 players,0,4,0.0,0.0,0.0,0.0,flat,0.0,386
-how to play sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,387
-how to play sudoku for beginners,0,1,0.0,0.0,0.0,0.0,flat,0.0,388
-how to set up solitaire,0,10,0.0,0.0,0.0,0.0,flat,0.0,389
-how to watch nfl games today,0,1,0.0,0.0,0.0,0.0,flat,0.0,390
-hunger games 2023,0,6,0.0,0.0,0.0,0.0,flat,0.0,391
-hunger games 2026,0,4,0.0,0.0,0.0,0.0,flat,0.0,392
-hunger games 6 film collection,0,1,0.0,0.0,0.0,0.0,flat,0.0,393
-hunger games ballad of songbirds and snakes,0,3,0.0,0.0,0.0,0.0,flat,0.0,394
-hunger games book,0,4,0.0,0.0,0.0,0.0,flat,0.0,395
-hunger games book set,0,4,0.0,0.0,0.0,0.0,flat,0.0,396
-hunger games books,0,4,0.0,0.0,0.0,0.0,flat,0.0,397
-hunger games cast,0,7,0.0,0.0,0.0,0.0,flat,0.0,398
-hunger games catching fire,0,6,0.0,0.0,0.0,0.0,flat,0.0,399
-hunger games district quiz,0,4,0.0,0.0,0.0,0.0,flat,0.0,400
-hunger games districts,0,1,0.0,0.0,0.0,0.0,flat,0.0,401
-hunger games in order,0,7,0.0,0.0,0.0,0.0,flat,0.0,402
-hunger games krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,403
-hunger games mockingjay,0,1,0.0,0.0,0.0,0.0,flat,0.0,404
-hunger games mockingjay part 2,0,1,0.0,0.0,0.0,0.0,flat,0.0,405
-hunger games movie,0,7,0.0,0.00188,0.013158,0.0,declining,0.0,406
-hunger games movies,0,7,0.0,0.00188,0.013158,0.0,declining,0.0,407
-hunger games movies in order,0,7,0.0,0.0,0.0,0.0,flat,0.0,408
-hunger games new,0,3,0.0,0.0,0.0,0.0,flat,0.0,409
-hunger games new movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,410
-hunger games order,0,4,0.0,0.0,0.0,0.0,flat,0.0,411
-hunger games prequel dropped theaters,0,4,0.0,0.0,0.0,0.0,flat,0.0,412
-hunger games prequel theater drop,0,4,0.0,0.0,0.0,0.0,flat,0.0,413
-hunger games showtimes,0,3,0.0,0.0,0.0,0.0,flat,0.0,414
-hunger games simulator,0,1,0.0,0.0,0.0,0.0,flat,0.0,415
-hunger games songbirds and snakes,0,7,0.0,0.0,0.0,0.0,flat,0.0,416
-hunger games streaming,0,4,0.0,0.0,0.0,0.0,flat,0.0,417
-hunger games sunrise on the reaping,0,7,0.0,0.005349,0.013158,0.014286,flat,0.0,418
-hunger games sunrise on the reaping cast,0,6,0.0,0.0,0.0,0.0,flat,0.0,419
-hunger games sunrise on the reaping showtimes,0,6,0.0,0.0,0.0,0.0,flat,0.0,420
-hunger games sunrise on the reaping where to watch,0,1,0.0,0.0,0.0,0.0,flat,0.0,421
-hunger games where to watch,0,4,0.0,0.0,0.0,0.0,flat,0.0,422
-hunger sunrise on the reaping,0,7,0.0,0.005349,0.013158,0.014286,flat,0.0,423
-i hate chess,0,4,0.0,0.0,0.0,0.0,flat,0.0,424
-illinois basketball,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,425
-indiana basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,426
-indiana football,0,1,0.0,0.0,0.0,0.0,flat,0.0,427
-iowa basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,428
-iowa football,0,1,0.0,0.0,0.0,0.0,flat,0.0,429
-is sudoku good for your brain,0,1,0.0,0.0,0.0,0.0,flat,0.0,430
-is there any college football games on today,0,1,0.0,0.0,0.0,0.0,flat,0.0,431
-is there any football games on today,0,4,0.0,0.0,0.0,0.0,flat,0.0,432
-is there any nfl games on today,0,1,0.0,0.0,0.0,0.0,flat,0.0,433
-is there football on today,0,1,0.0,0.0,0.0,0.0,flat,0.0,434
-iso basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,435
-iu basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,436
-jinx,0,4,0.0,0.0,0.0,0.0,flat,0.0,437
-jinx meaning,0,4,0.0,0.0,0.0,0.0,flat,0.0,438
-jinxed,0,4,0.0,0.0,0.0,0.0,flat,0.0,439
-jinxed game,0,1,0.0,0.0,0.0,0.0,flat,0.0,440
-jonathan adler mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,441
-kabloom,0,4,0.0,0.0,0.0,0.0,flat,0.0,442
-katniss,0,4,0.0,0.0,0.0,0.0,flat,0.0,443
-kegillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,444
-keillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,445
-kentucky basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,446
-kentucky wildcats men's basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,447
-killer sudoku,0,10,0.0,0.0,0.0,0.0,flat,0.0,448
-klondike solitaire,0,10,0.0,0.0,0.0,0.0,flat,0.0,449
-knitting needles,0,4,0.0,0.0,0.0,0.0,flat,0.0,450
-krillion answers,0,4,0.0,0.0,0.0,0.0,flat,0.0,451
-krillion answers today,0,4,0.0,0.0,0.0,0.0,flat,0.0,452
-krillion but endless,0,1,0.0,0.0,0.0,0.0,flat,0.0,453
-krillion free,0,4,0.0,0.0,0.0,0.0,flat,0.0,454
-krillion game,0,4,0.0,0.005529,0.0,0.0,flat,0.0,455
-krillion games,0,4,0.0,0.0,0.0,0.0,flat,0.0,456
-krillion io,0,4,0.0,0.0,0.0,0.0,flat,0.0,457
-krillion like games,0,3,0.0,0.0,0.0,0.0,flat,0.0,458
-krillion today,0,1,0.0,0.0,0.0,0.0,flat,0.0,459
-krillion unlimited,0,1,0.0,0.014286,0.014286,0.014286,flat,0.0,460
-krillion unlimited free,0,1,0.0,0.0,0.0,0.0,flat,0.0,461
-krillion.ca,0,4,0.0,0.0,0.0,0.0,flat,0.0,462
-la crossword,0,4,0.0,0.0,0.0,0.0,flat,0.0,463
-la times crossword,0,4,0.0,0.0,0.0,0.0,flat,0.0,464
-lambda,0,3,0.0,0.0,0.0,0.0,flat,0.0,465
-land of mahjong,0,4,0.0,0.0,0.0,0.0,flat,0.0,466
-lego chess set,0,3,0.0,0.0,0.0,0.0,flat,0.0,467
-ll cool j,0,1,0.0,0.0,0.0,0.0,flat,0.0,468
-louisville basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,469
-low bar nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,470
-lsu basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,471
-magnet chess,0,7,0.0,0.0,0.0,0.0,flat,0.0,472
-magnet chess game,0,4,0.0,0.0,0.0,0.0,flat,0.0,473
-magnetic chess game,0,4,0.0,0.0,0.0,0.0,flat,0.0,474
-mags hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,475
-mahjong 2027 card,0,1,0.0,0.0,0.0,0.0,flat,0.0,476
-mahjong accessories,0,6,0.0,0.0,0.0,0.0,flat,0.0,477
-mahjong bag,0,6,0.0,0.0,0.0,0.0,flat,0.0,478
-mahjong card,0,10,0.0,0.0,0.0,0.0,flat,0.0,479
-mahjong card 2026 pdf,0,3,0.0,0.0,0.0,0.0,flat,0.0,480
-mahjong cards,0,3,0.0,0.0,0.0,0.0,flat,0.0,481
-mahjong christmas ornament,0,3,0.0,0.0,0.0,0.0,flat,0.0,482
-mahjong free,0,1,0.0,0.0,0.0,0.0,flat,0.0,483
-mahjong free online,0,6,0.0,0.0,0.0,0.0,flat,0.0,484
-mahjong game,0,10,0.0,0.0,0.0,0.0,flat,0.0,485
-mahjong games,0,10,0.0,0.0,0.0,0.0,flat,0.0,486
-mahjong gift ideas,0,10,0.0,0.0,0.0,0.0,flat,0.0,487
-mahjong gifts,0,10,0.0,0.0,0.0,0.0,flat,0.0,488
-mahjong gifts for women,0,9,0.0,0.0,0.0,0.0,flat,0.0,489
-mahjong how to play,0,7,0.0,0.0,0.0,0.0,flat,0.0,490
-mahjong mat,0,10,0.0,0.0,0.0,0.0,flat,0.0,491
-mahjong near me,0,10,0.0,0.0,0.0,0.0,flat,0.0,492
-mahjong online,0,9,0.0,0.0,0.0,0.0,flat,0.0,493
-mahjong ornament,0,9,0.0,0.0,0.0,0.0,flat,0.0,494
-mahjong pajamas,0,6,0.0,0.0,0.0,0.0,flat,0.0,495
-mahjong racks,0,9,0.0,0.0,0.0,0.0,flat,0.0,496
-mahjong rules,0,1,0.0,0.0,0.0,0.0,flat,0.0,497
-mahjong set,0,10,0.0,0.0,0.0,0.0,flat,0.0,498
-mahjong set near me,0,1,0.0,0.0,0.0,0.0,flat,0.0,499
-mahjong sets,0,10,0.0,0.0,0.0,0.0,flat,0.0,500
-mahjong solitaire,0,10,0.0,0.0,0.0,0.0,flat,0.0,501
-mahjong studios,0,3,0.0,0.0,0.0,0.0,flat,0.0,502
-mahjong table,0,10,0.0,0.0,0.0,0.0,flat,0.0,503
-mahjong tiles,0,10,0.0,0.0,0.0,0.0,flat,0.0,504
-mahjong tiles meaning,0,4,0.0,0.0,0.0,0.0,flat,0.0,505
-mahjong tiles set,0,3,0.0,0.0,0.0,0.0,flat,0.0,506
-maison lude mahjong,0,6,0.0,0.0,0.0,0.0,flat,0.0,507
-maison lude mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,508
-major league baseball,0,1,0.0,0.0,0.0,0.0,flat,0.0,509
-manticore,0,4,0.0,0.0,0.0,0.0,flat,0.0,510
-manticore meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,511
-marvel krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,512
-math cool games,0,1,0.0,0.0,0.0,0.0,flat,0.0,513
-math game,0,1,0.0,0.0,0.0,0.0,flat,0.0,514
-math games for kids,0,4,0.0,0.0,0.0,0.0,flat,0.0,515
-math games online,0,4,0.0,0.0,0.0,0.0,flat,0.0,516
-math playground,0,3,0.0,0.0,0.0,0.0,flat,0.0,517
-math playground games,0,4,0.0,0.0,0.0,0.0,flat,0.0,518
-medical krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,519
-medrare,0,4,0.0,0.0,0.0,0.0,flat,0.0,520
-merit mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,521
-miami football,0,1,0.0,0.0,0.0,0.0,flat,0.0,522
-michigan basketball,0,1,0.0,0.0,0.0,0.0,flat,0.0,523
-michigan football,0,1,0.0,0.0,0.0,0.0,flat,0.0,524
-michigan football news,0,1,0.0,0.0,0.0,0.0,flat,0.0,525
-midi crossword,0,4,0.0,0.0,0.0,0.0,flat,0.0,526
-mike phillips baseball,0,4,0.0,0.0,0.0,0.0,flat,0.0,527
-minecraft krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,528
-mineillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,529
-minellion,0,3,0.0,0.0,0.0,0.0,flat,0.0,530
-minesweeper,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,531
-mini crossword nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,532
-missive,0,3,0.0,0.0,0.0,0.0,flat,0.0,533
-missouri farmhouse vintage baseball cards,0,3,0.0,0.0,0.0,0.0,flat,0.0,534
-mittens chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,535
-mlb baseball lockout,0,6,0.0,0.0,0.0,0.0,flat,0.0,536
-modicum,0,3,0.0,0.0,0.0,0.0,flat,0.0,537
-movie krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,538
-national mahjong league 2027 card,0,3,0.0,0.0,0.0,0.0,flat,0.0,539
-nba games today,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,540
-nba games today today,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,541
-nba today,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,542
-nba today games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,543
-ncaa basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,544
-ncaa games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,545
-ncaa mens basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,546
-ncaa volleyball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,547
-new hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,548
-new york times,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,549
-new york times connections,0,6,0.0,0.0,0.0,0.0,flat,0.0,550
-new york times crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,551
-new york times sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,552
-nfl christmas games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,553
-nfl christmas games 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,554
-nfl football games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,555
-nfl football games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,556
-nfl games on thanksgiving,0,3,0.0,0.0,0.0,0.0,flat,0.0,557
-nfl games on today,0,3,0.0,0.0,0.0,0.0,flat,0.0,558
-nfl games on tv today,0,3,0.0,0.0,0.0,0.0,flat,0.0,559
-nfl games schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,560
-nfl games sunday,0,3,0.0,0.0,0.0,0.0,flat,0.0,561
-nfl games this week,0,3,0.0,0.0,0.0,0.0,flat,0.0,562
-nfl games today on tv,0,3,0.0,0.0,0.0,0.0,flat,0.0,563
-nfl games today this weekend,0,3,0.0,0.0,0.0,0.0,flat,0.0,564
-nfl games tomorrow,0,3,0.0,0.0,0.0,0.0,flat,0.0,565
-nfl games tonight,0,3,0.0,0.0,0.0,0.0,flat,0.0,566
-nfl krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,567
-nfl saturday games,0,3,0.0,0.0,0.0,0.0,flat,0.0,568
-noillirk,0,3,0.0,0.0,0.0,0.0,flat,0.0,569
-nu meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,570
-ny connections,0,3,0.0,0.0,0.0,0.0,flat,0.0,571
-nyt connections,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,572
-nyt connections hint,0,6,0.0,0.0,0.0,0.0,flat,0.0,573
-nyt connections hints,0,6,0.0,0.0,0.0,0.0,flat,0.0,574
-nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,575
-nyt crossword answers,0,3,0.0,0.0,0.0,0.0,flat,0.0,576
-nyt crossword today,0,3,0.0,0.0,0.0,0.0,flat,0.0,577
-nyt mini,0,3,0.0,0.0,0.0,0.0,flat,0.0,578
-nyt sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,579
-nyt sudoku easy,0,3,0.0,0.0,0.0,0.0,flat,0.0,580
-nyt sudoku medium,0,3,0.0,0.0,0.0,0.0,flat,0.0,581
-nyt wordle,0,6,0.0,0.012032,0.013158,0.010526,declining,0.0,582
-nytimes sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,583
-oberman,0,3,0.0,0.0,0.0,0.0,flat,0.0,584
-oh my mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,585
-omit,0,3,0.0,0.0,0.0,0.0,flat,0.0,586
-omit meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,587
-one in a krillion,0,3,0.0,0.012163,0.014085,0.010638,declining,0.0,588
-one in a krillion answers today,0,3,0.0,0.0,0.0,0.0,flat,0.0,589
-one in a krillion game,0,3,0.0,0.0,0.0,0.0,flat,0.0,590
-one in krillion,0,3,0.0,0.012163,0.014085,0.010638,declining,0.0,591
-online chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,592
-online crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,593
-online crossword puzzles,0,3,0.0,0.0,0.0,0.0,flat,0.0,594
-online games,0,6,0.0,0.01207,0.013158,0.010753,flat,0.0,595
-online solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,596
-online sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,597
-opposite krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,598
-ovo game,0,3,0.0,0.0,0.0,0.0,flat,0.0,599
-palo santo,0,3,0.0,0.0,0.0,0.0,flat,0.0,600
-panache hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,601
-parabola,0,3,0.0,0.0,0.0,0.0,flat,0.0,602
-parcells,0,3,0.0,0.0,0.0,0.0,flat,0.0,603
-party app crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,604
-peahen,0,3,0.0,0.0,0.0,0.0,flat,0.0,605
-peplum,0,3,0.0,0.0,0.0,0.0,flat,0.0,606
-play chess,0,9,0.0,0.0,0.0,0.0,flat,0.0,607
-play free solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,608
-play mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,609
-play snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,610
-play solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,611
-play solitaire free,0,6,0.0,0.0,0.0,0.0,flat,0.0,612
-play sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,613
-playoff games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,614
-pleasedontban chess com,0,3,0.0,0.0,0.0,0.0,flat,0.0,615
-plotz,0,3,0.0,0.0,0.0,0.0,flat,0.0,616
-plutarch hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,617
-pocket sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,618
-printable sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,619
-ps5 games,0,3,0.0,0.004386,0.013158,0.0,declining,0.0,620
-puzzles,0,3,0.0,0.012201,0.014085,0.010753,declining,0.0,621
-rawlings baseball gloves,0,3,0.0,0.0,0.0,0.0,flat,0.0,622
-redrum,0,3,0.0,0.0,0.0,0.0,flat,0.0,623
-redrum meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,624
-ricochet rapper,0,3,0.0,0.0,0.0,0.0,flat,0.0,625
-run 3 cool math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,626
-scratch games,0,3,0.0,0.0,0.0,0.0,flat,0.0,627
-silka hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,628
-snake apple game,0,9,0.0,0.0,0.0,0.0,flat,0.0,629
-snake game google doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,630
-snake game io,0,9,0.0,0.0,0.0,0.0,flat,0.0,631
-snake game online,0,9,0.0,0.0,0.0,0.0,flat,0.0,632
-snake games,0,6,0.0,0.0,0.0,0.0,flat,0.0,633
-snake google game,0,6,0.0,0.0,0.0,0.0,flat,0.0,634
-snake io,0,6,0.0,0.0,0.0,0.0,flat,0.0,635
-snake the game,0,3,0.0,0.0,0.0,0.0,flat,0.0,636
-snake.io,0,3,0.0,0.0,0.0,0.0,flat,0.0,637
-snakes,0,3,0.0,0.013255,0.012346,0.014085,flat,0.0,638
-snow hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,639
-snow rider,0,3,0.0,0.0,0.0,0.0,flat,0.0,640
-snow rider 3d,0,3,0.0,0.0,0.0,0.0,flat,0.0,641
-soccer games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,642
-solitaire 247,0,6,0.0,0.0,0.0,0.0,flat,0.0,643
-solitaire clothing,0,3,0.0,0.0,0.0,0.0,flat,0.0,644
-solitaire for free,0,6,0.0,0.0,0.0,0.0,flat,0.0,645
-solitaire free,0,3,0.0,0.0,0.0,0.0,flat,0.0,646
-solitaire game,0,9,0.0,0.0,0.0,0.0,flat,0.0,647
-solitaire game free,0,3,0.0,0.0,0.0,0.0,flat,0.0,648
-solitaire games,0,9,0.0,0.0,0.0,0.0,flat,0.0,649
-solitaire games free,0,6,0.0,0.0,0.0,0.0,flat,0.0,650
-solitaire google,0,3,0.0,0.0,0.0,0.0,flat,0.0,651
-solitaire online,0,3,0.0,0.0,0.0,0.0,flat,0.0,652
-solitaire online free,0,6,0.0,0.0,0.0,0.0,flat,0.0,653
-solitaire play,0,3,0.0,0.0,0.0,0.0,flat,0.0,654
-solitaire ring,0,9,0.0,0.0,0.0,0.0,flat,0.0,655
-solitaire set up,0,3,0.0,0.0,0.0,0.0,flat,0.0,656
-solitaire spider,0,9,0.0,0.0,0.0,0.0,flat,0.0,657
-solitare,0,3,0.0,0.0,0.0,0.0,flat,0.0,658
-spelling bee nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,659
-spider solitaire free,0,3,0.0,0.0,0.0,0.0,flat,0.0,660
-spoonerism,0,3,0.0,0.0,0.0,0.0,flat,0.0,661
-sports connections,0,3,0.0,0.0,0.0,0.0,flat,0.0,662
-sports krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,663
-squillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,664
-strands hint,0,6,0.0,0.0,0.0,0.0,flat,0.0,665
-strands today,0,3,0.0,0.0,0.0,0.0,flat,0.0,666
-stuttgarter,0,3,0.0,0.0,0.0,0.0,flat,0.0,667
-sudoku,0,24,0.0,0.00706,0.012346,0.0,declining,0.0,668
-sudoku 247,0,3,0.0,0.0,0.0,0.0,flat,0.0,669
-sudoku book,0,5,0.0,0.0,0.0,0.0,flat,0.0,670
-sudoku books,0,8,0.0,0.0,0.0,0.0,flat,0.0,671
-sudoku coach,0,5,0.0,0.0,0.0,0.0,flat,0.0,672
-sudoku easy,0,2,0.0,0.0,0.0,0.0,flat,0.0,673
-sudoku extreme online free,0,3,0.0,0.0,0.0,0.0,flat,0.0,674
-sudoku free online,0,6,0.0,0.0,0.0,0.0,flat,0.0,675
-sudoku game,0,8,0.0,0.0,0.0,0.0,flat,0.0,676
-sudoku games,0,7,0.0,0.0,0.0,0.0,flat,0.0,677
-sudoku hard,0,6,0.0,0.0,0.0,0.0,flat,0.0,678
-sudoku how to play,0,3,0.0,0.0,0.0,0.0,flat,0.0,679
-sudoku medium,0,6,0.0,0.0,0.0,0.0,flat,0.0,680
-sudoku new york times,0,3,0.0,0.0,0.0,0.0,flat,0.0,681
-sudoku new york times number puzzles — the new york times,0,3,0.0,0.0,0.0,0.0,flat,0.0,682
-sudoku nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,683
-sudoku online,0,4,0.0,0.0,0.0,0.0,flat,0.0,684
-sudoku puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,685
-sudoku puzzles,0,7,0.0,0.0,0.0,0.0,flat,0.0,686
-sudoku techniques,0,3,0.0,0.0,0.0,0.0,flat,0.0,687
-suduko,0,3,0.0,0.0,0.0,0.0,flat,0.0,688
-sunrise on the reaping,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,689
-sunrise on the reaping cast,0,3,0.0,0.0,0.0,0.0,flat,0.0,690
-superhardalgebraproblems,0,3,0.0,0.0,0.0,0.0,flat,0.0,691
-tapirs,0,1,0.0,0.0,0.0,0.0,flat,0.0,692
-target mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,693
-thanksgiving football games,0,6,0.0,0.0,0.0,0.0,flat,0.0,694
-thanksgiving games nfl,0,3,0.0,0.0,0.0,0.0,flat,0.0,695
-thanksgiving mahjong,0,6,0.0,0.0,0.0,0.0,flat,0.0,696
-the hunger games cast,0,1,0.0,0.0,0.0,0.0,flat,0.0,697
-the hunger games movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,698
-the hunger games movies,0,1,0.0,0.0,0.0,0.0,flat,0.0,699
-the hunger games sunrise on the reaping,0,4,0.0,0.0,0.0,0.0,flat,0.0,700
-the hunger games sunrise on the reaping cast,0,3,0.0,0.0,0.0,0.0,flat,0.0,701
-the hunger games sunrise on the reaping showtimes,0,3,0.0,0.0,0.0,0.0,flat,0.0,702
-the hunger sunrise on the reaping,0,1,0.0,0.0,0.0,0.0,flat,0.0,703
-the krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,704
-the mahjong,0,7,0.0,0.0,0.0,0.0,flat,0.0,705
-the snake game,0,6,0.0,0.0,0.0,0.0,flat,0.0,706
-tigris hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,707
-titus hunger games,0,1,0.0,0.0,0.0,0.0,flat,0.0,708
-todays connections,0,4,0.0,0.0,0.0,0.0,flat,0.0,709
-todays nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,710
-topps,0,3,0.0,0.013677,0.012987,0.015385,flat,0.0,711
-topps baseball cards,0,4,0.0,0.0,0.0,0.0,flat,0.0,712
-topps chrome baseball 2026,0,4,0.0,0.0,0.0,0.0,flat,0.0,713
-topps chrome update baseball 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,714
-total chess world championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,715
-unblemished nyt crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,716
-unkrillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,717
-unlimited krillion,0,3,0.0,0.013468,0.012821,0.012658,flat,0.0,718
-usa crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,719
-usa today crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,720
-vita mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,721
-volleyball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,722
-web sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,723
-wellie hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,724
-what football games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,725
-what games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,726
-what is a lockout in baseball,0,4,0.0,0.0,0.0,0.0,flat,0.0,727
-what is chess pie,0,3,0.0,0.0,0.0,0.0,flat,0.0,728
-what is krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,729
-what is mahjong,0,7,0.0,0.0,0.0,0.0,flat,0.0,730
-what is sudoku,0,1,0.0,0.0,0.0,0.0,flat,0.0,731
-what nfl games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,732
-where to watch hunger games,0,4,0.0,0.0,0.0,0.0,flat,0.0,733
-why are there nfl games today,0,1,0.0,0.0,0.0,0.0,flat,0.0,734
-why did bobby fischer hate chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,735
-will there be another hunger games book,0,3,0.0,0.0,0.0,0.0,flat,0.0,736
-wiress hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,737
-women's college basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,738
-wonder woman foe,0,3,0.0,0.0,0.0,0.0,flat,0.0,739
-wordle hint today,0,1,0.0,0.0,0.0,0.0,flat,0.0,740
-wordle nyt,0,6,0.0,0.013572,0.012987,0.012658,flat,0.0,741
-world chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,742
-world chess championship,0,6,0.0,0.0,0.0,0.0,flat,0.0,743
-world of solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,744
-world solitaire,0,7,0.0,0.0,0.0,0.0,flat,0.0,745
-xavier taylor baseball accident,0,3,0.0,0.0,0.0,0.0,flat,0.0,746
-yellow mountain mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,747
-zebra krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,748
-zorro,0,3,0.0,0.0,0.0,0.0,flat,0.0,749
+football games today,4,11,0.363636,0.021155,0.026316,0.044118,rising,0.08462,25
+wordle,3,3,1.0,0.145152,0.2,0.108696,declining,0.435456,26
+nfl today,3,4,0.75,0.09686,0.028169,0.294872,rising,0.29058,27
+nyt,3,3,1.0,0.041911,0.04,0.043478,flat,0.125733,28
+nfl games today,3,8,0.375,0.037076,0.013158,0.205128,rising,0.111228,29
+bowl game,3,5,0.6,0.02839,0.029851,0.058824,rising,0.08517,30
+college football today,3,9,0.333333,0.025182,0.104478,0.014286,declining,0.075546,31
+the hunger games,3,4,0.75,0.02372,0.025974,0.012821,declining,0.07116,32
+nba games,3,7,0.428571,0.021023,0.026316,0.051282,rising,0.063069,33
+blooket,3,8,0.375,0.017662,0.014925,0.0,declining,0.052986,34
+free games,3,13,0.230769,0.017227,0.012346,0.014706,flat,0.051681,35
+strands,3,9,0.333333,0.017135,0.013158,0.010753,flat,0.051405,36
+mahjong,3,25,0.12,0.014813,0.012346,0.014706,flat,0.044439,37
+santa tracker,2,7,0.285714,0.074944,0.014085,0.0,declining,0.149888,38
+wordle hint,2,4,0.5,0.019874,0.025974,0.012821,declining,0.039748,39
+chiefs game,2,5,0.4,0.017931,0.014925,0.0,declining,0.035862,40
+college football games,2,8,0.25,0.01252,0.029851,0.014286,declining,0.02504,41
+49ers game,2,5,0.4,0.012414,0.0,0.0,flat,0.024828,42
+miami football,1,2,0.5,0.044117,0.0,0.088235,rising,0.044117,43
+football today college,1,2,0.5,0.036555,0.014286,0.058824,rising,0.036555,44
+lions game,1,2,0.5,0.035715,0.071429,0.0,declining,0.035715,45
+games today football,1,2,0.5,0.029202,0.014286,0.044118,rising,0.029202,46
+football scores,1,2,0.5,0.021849,0.014286,0.029412,rising,0.021849,47
+google games,1,3,0.333333,0.016957,0.04,0.01087,declining,0.016957,48
+wordle connections,1,4,0.25,0.016627,0.012987,0.012821,flat,0.016627,49
+wordle today,1,5,0.2,0.016287,0.012987,0.014925,flat,0.016287,50
+bengals game,1,4,0.25,0.014359,0.044776,0.0,declining,0.014359,51
+unblocked games,1,4,0.25,0.013422,0.012987,0.0,declining,0.013422,52
+cowboys game,1,5,0.2,0.01217,0.0,0.0,flat,0.01217,53
+bills game,1,4,0.25,0.011194,0.044776,0.0,declining,0.011194,54
+christmas games,1,7,0.142857,0.010048,0.014925,0.0,declining,0.010048,55
+college games today,1,7,0.142857,0.008327,0.029851,0.0,declining,0.008327,56
+broncos game,1,4,0.25,0.007463,0.029851,0.0,declining,0.007463,57
+snake game,1,25,0.04,0.005829,0.012346,0.0,declining,0.005829,58
+steam free games december 11,1,6,0.166667,0.004386,0.026316,0.0,declining,0.004386,59
+2026 mahjong card,0,3,0.0,0.0,0.0,0.0,flat,0.0,60
+2026 topps chrome update baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,61
+2026 topps chrome update baseball checklist,0,9,0.0,0.0,0.0,0.0,flat,0.0,62
+2027 mahjong card,0,9,0.0,0.0,0.0,0.0,flat,0.0,63
+24/7 sudoku,0,6,0.0,0.0,0.0,0.0,flat,0.0,64
+247 mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,65
+247 solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,66
+8 ball pool cool math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,67
+a2000 baseball glove,0,3,0.0,0.0,0.0,0.0,flat,0.0,68
+aarp solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,69
+acc championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,70
+adidas baseball cleats,0,6,0.0,0.0,0.0,0.0,flat,0.0,71
+alabama city crossword clue,0,3,0.0,0.0,0.0,0.0,flat,0.0,72
+alabama crimson tide football,0,3,0.0,0.0,0.0,0.0,flat,0.0,73
+alabama football,0,3,0.0,0.0,0.0,0.0,flat,0.0,74
+alice walker,0,3,0.0,0.0,0.0,0.0,flat,0.0,75
+alien gambit,0,6,0.0,0.0,0.0,0.0,flat,0.0,76
+american mahjong,0,12,0.0,0.0,0.0,0.0,flat,0.0,77
+american mahjong set,0,9,0.0,0.0,0.0,0.0,flat,0.0,78
+american vs chinese mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,79
+ampert hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,80
+anther,0,3,0.0,0.0,0.0,0.0,flat,0.0,81
+any college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,82
+any football games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,83
+any nfl games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,84
+are there any college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,85
+are there any football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,86
+are there any nfl games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,87
+are there any nfl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,88
+are there nfl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,89
+arkansas basketball,0,3,0.0,0.0,0.0,0.0,flat,0.0,90
+army football,0,3,0.0,0.004016,0.0,0.012048,rising,0.0,91
+army navy game,0,3,0.0,0.0,0.0,0.0,flat,0.0,92
+army navy game 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,93
+automatic mahjong table,0,6,0.0,0.0,0.0,0.0,flat,0.0,94
+ball recall,0,3,0.0,0.0,0.0,0.0,flat,0.0,95
+baseball 101,0,9,0.0,0.0,0.0,0.0,flat,0.0,96
+baseball bag,0,3,0.0,0.0,0.0,0.0,flat,0.0,97
+baseball bat,0,9,0.0,0.0,0.0,0.0,flat,0.0,98
+baseball bros,0,9,0.0,0.0,0.0,0.0,flat,0.0,99
+baseball cap,0,9,0.0,0.0,0.0,0.0,flat,0.0,100
+baseball caps,0,3,0.0,0.0,0.0,0.0,flat,0.0,101
+baseball card,0,3,0.0,0.0,0.0,0.0,flat,0.0,102
+baseball card shops near me,0,9,0.0,0.0,0.0,0.0,flat,0.0,103
+baseball cards,0,9,0.0,0.0,0.0,0.0,flat,0.0,104
+baseball cards near me,0,3,0.0,0.0,0.0,0.0,flat,0.0,105
+baseball cleats,0,9,0.0,0.0,0.0,0.0,flat,0.0,106
+baseball doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,107
+baseball drip,0,9,0.0,0.0,0.0,0.0,flat,0.0,108
+baseball field,0,6,0.0,0.0,0.0,0.0,flat,0.0,109
+baseball game,0,9,0.0,0.0,0.0,0.0,flat,0.0,110
+baseball game google,0,3,0.0,0.0,0.0,0.0,flat,0.0,111
+baseball games,0,9,0.0,0.0,0.0,0.0,flat,0.0,112
+baseball glove,0,9,0.0,0.0,0.0,0.0,flat,0.0,113
+baseball gloves,0,9,0.0,0.0,0.0,0.0,flat,0.0,114
+baseball google,0,9,0.0,0.0,0.0,0.0,flat,0.0,115
+baseball google game,0,3,0.0,0.0,0.0,0.0,flat,0.0,116
+baseball hall of fame,0,3,0.0,0.0,0.0,0.0,flat,0.0,117
+baseball hat,0,6,0.0,0.0,0.0,0.0,flat,0.0,118
+baseball hats,0,9,0.0,0.0,0.0,0.0,flat,0.0,119
+baseball krillion,0,9,0.0,0.0,0.0,0.0,flat,0.0,120
+baseball lifestyle,0,9,0.0,0.0,0.0,0.0,flat,0.0,121
+baseball lifestyle 101,0,9,0.0,0.0,0.0,0.0,flat,0.0,122
+baseball lifestyle crocs,0,3,0.0,0.0,0.0,0.0,flat,0.0,123
+baseball lockout,0,9,0.0,0.0,0.0,0.0,flat,0.0,124
+baseball lockout news,0,3,0.0,0.0,0.0,0.0,flat,0.0,125
+baseball projector game,0,6,0.0,0.0,0.0,0.0,flat,0.0,126
+baseball savant,0,3,0.0,0.0,0.0,0.0,flat,0.0,127
+baseball season,0,3,0.0,0.0,0.0,0.0,flat,0.0,128
+baseball strike,0,6,0.0,0.0,0.0,0.0,flat,0.0,129
+baseball teams,0,9,0.0,0.0,0.0,0.0,flat,0.0,130
+baseball tee,0,6,0.0,0.0,0.0,0.0,flat,0.0,131
+basketball games,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,132
+basketball games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,133
+basketball hoop,0,3,0.0,0.0,0.0,0.0,flat,0.0,134
+basketball shoes,0,3,0.0,0.0,0.0,0.0,flat,0.0,135
+be cool,0,3,0.0,0.0,0.0,0.0,flat,0.0,136
+bears game,0,3,0.0,0.009194,0.014925,0.0,declining,0.0,137
+beast games season 3,0,3,0.0,0.0,0.0,0.0,flat,0.0,138
+belcher,0,6,0.0,0.0,0.0,0.0,flat,0.0,139
+best mahjong sets,0,3,0.0,0.0,0.0,0.0,flat,0.0,140
+big 10 championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,141
+big 12 championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,142
+big ten championship game,0,3,0.0,0.0,0.0,0.0,flat,0.0,143
+bills game today,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,144
+bliss solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,145
+bobby fischer,0,3,0.0,0.0,0.0,0.0,flat,0.0,146
+bobby fischer i hate chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,147
+bowl game schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,148
+bowl games,0,6,0.0,0.009093,0.014925,0.012048,flat,0.0,149
+bowl games 2026,0,9,0.0,0.0,0.0,0.0,flat,0.0,150
+bowl games today,0,6,0.0,0.002488,0.0,0.0,flat,0.0,151
+broncos game today,0,3,0.0,0.0,0.0,0.0,flat,0.0,152
+buffalo bills game,0,3,0.0,0.0,0.0,0.0,flat,0.0,153
+bullpen baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,154
+byu football,0,3,0.0,0.0,0.0,0.0,flat,0.0,155
+calder sculpture,0,3,0.0,0.0,0.0,0.0,flat,0.0,156
+can you play mahjong with 2 people,0,3,0.0,0.0,0.0,0.0,flat,0.0,157
+can you play mahjong with two people,0,6,0.0,0.0,0.0,0.0,flat,0.0,158
+candide,0,6,0.0,0.0,0.0,0.0,flat,0.0,159
+cato hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,160
+cfp bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,161
+cfp first round game,0,6,0.0,0.004802,0.014925,0.0,declining,0.0,162
+cfp games,0,6,0.0,0.004802,0.014925,0.0,declining,0.0,163
+cfp games today,0,6,0.0,0.002488,0.014925,0.0,declining,0.0,164
+character flaw nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,165
+chess ai,0,12,0.0,0.0,0.0,0.0,flat,0.0,166
+chess board,0,12,0.0,0.0,0.0,0.0,flat,0.0,167
+chess bot,0,12,0.0,0.0,0.0,0.0,flat,0.0,168
+chess championship,0,12,0.0,0.0,0.0,0.0,flat,0.0,169
+chess championship 2026,0,12,0.0,0.0,0.0,0.0,flat,0.0,170
+chess cheater,0,6,0.0,0.0,0.0,0.0,flat,0.0,171
+chess com,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,172
+chess cool math games,0,6,0.0,0.0,0.0,0.0,flat,0.0,173
+chess game,0,12,0.0,0.0,0.0,0.0,flat,0.0,174
+chess games,0,12,0.0,0.0,0.0,0.0,flat,0.0,175
+chess kids,0,12,0.0,0.0,0.0,0.0,flat,0.0,176
+chess online,0,6,0.0,0.0,0.0,0.0,flat,0.0,177
+chess openings,0,12,0.0,0.0,0.0,0.0,flat,0.0,178
+chess pie,0,12,0.0,0.0,0.0,0.0,flat,0.0,179
+chess pie recipe,0,9,0.0,0.0,0.0,0.0,flat,0.0,180
+chess pieces,0,12,0.0,0.0,0.0,0.0,flat,0.0,181
+chess rankings,0,6,0.0,0.0,0.0,0.0,flat,0.0,182
+chess set,0,12,0.0,0.0,0.0,0.0,flat,0.0,183
+chess setup,0,6,0.0,0.0,0.0,0.0,flat,0.0,184
+chess world,0,9,0.0,0.0,0.0,0.0,flat,0.0,185
+chess world championship,0,9,0.0,0.0,0.0,0.0,flat,0.0,186
+chess world championship 2026,0,12,0.0,0.0,0.0,0.0,flat,0.0,187
+chess.com,0,3,0.0,0.0,0.0,0.0,flat,0.0,188
+chinese mahjong,0,12,0.0,0.0,0.0,0.0,flat,0.0,189
+chinese mahjong rules,0,3,0.0,0.0,0.0,0.0,flat,0.0,190
+chinese mahjong set,0,6,0.0,0.0,0.0,0.0,flat,0.0,191
+chivas game,0,3,0.0,0.0,0.0,0.0,flat,0.0,192
+chocolate chess pie,0,9,0.0,0.0,0.0,0.0,flat,0.0,193
+chocolate chess pie recipe,0,9,0.0,0.0,0.0,0.0,flat,0.0,194
+christmas crossword,0,6,0.0,0.0,0.0,0.0,flat,0.0,195
+christmas crossword puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,196
+christmas day nfl games,0,6,0.0,0.0,0.0,0.0,flat,0.0,197
+christmas eve nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,198
+christmas mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,199
+christmas nfl games 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,200
+classic solitaire,0,12,0.0,0.0,0.0,0.0,flat,0.0,201
+classroom games,0,6,0.0,0.0,0.0,0.0,flat,0.0,202
+coddy chess,0,9,0.0,0.0,0.0,0.0,flat,0.0,203
+college basketball,0,3,0.0,0.01321,0.014925,0.012048,flat,0.0,204
+college basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,205
+college bowl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,206
+college football bowl games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,207
+college football bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,208
+college football games on today,0,6,0.0,0.0,0.0,0.0,flat,0.0,209
+college football games on tv today,0,3,0.0,0.0,0.0,0.0,flat,0.0,210
+college football games today,0,6,0.0,0.004975,0.014925,0.0,declining,0.0,211
+college football on today,0,3,0.0,0.0,0.0,0.0,flat,0.0,212
+college football playoff,0,3,0.0,0.0,0.0,0.0,flat,0.0,213
+college football playoff bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,214
+college football playoff games today,0,6,0.0,0.0,0.0,0.0,flat,0.0,215
+college football playoff schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,216
+college football playoffs,0,3,0.0,0.004975,0.014925,0.0,declining,0.0,217
+college football playoffs bracket,0,3,0.0,0.0,0.0,0.0,flat,0.0,218
+college football schedule today,0,3,0.0,0.0,0.0,0.0,flat,0.0,219
+college football scores,0,3,0.0,0.0,0.0,0.0,flat,0.0,220
+college football scores today,0,3,0.0,0.0,0.0,0.0,flat,0.0,221
+college football today playoffs,0,3,0.0,0.0,0.0,0.0,flat,0.0,222
+conclude crossword clue,0,3,0.0,0.0,0.0,0.0,flat,0.0,223
+connections academy,0,3,0.0,0.0,0.0,0.0,flat,0.0,224
+connections answer,0,3,0.0,0.0,0.0,0.0,flat,0.0,225
+connections answers,0,9,0.0,0.0,0.0,0.0,flat,0.0,226
+connections answers today,0,3,0.0,0.0,0.0,0.0,flat,0.0,227
+connections game,0,9,0.0,0.0,0.0,0.0,flat,0.0,228
+connections hint,0,9,0.0,0.012882,0.013158,0.012048,flat,0.0,229
+connections hint today,0,9,0.0,0.001658,0.0,0.0,flat,0.0,230
+connections hints,0,9,0.0,0.0,0.0,0.0,flat,0.0,231
+connections hints today,0,9,0.0,0.0,0.0,0.0,flat,0.0,232
+connections nyt,0,6,0.0,0.012575,0.013158,0.012048,flat,0.0,233
+connections sports,0,3,0.0,0.0,0.0,0.0,flat,0.0,234
+connections today,0,9,0.0,0.011223,0.013158,0.012048,flat,0.0,235
+cool cars,0,3,0.0,0.0,0.0,0.0,flat,0.0,236
+cool christmas gifts,0,3,0.0,0.0,0.0,0.0,flat,0.0,237
+cool colors,0,3,0.0,0.0,0.0,0.0,flat,0.0,238
+cool dog gta 6,0,3,0.0,0.0,0.0,0.0,flat,0.0,239
+cool gifts,0,3,0.0,0.0,0.0,0.0,flat,0.0,240
+cool gifts for men,0,3,0.0,0.0,0.0,0.0,flat,0.0,241
+cool grey 11,0,3,0.0,0.0,0.0,0.0,flat,0.0,242
+cool hoodies,0,3,0.0,0.0,0.0,0.0,flat,0.0,243
+cool lighters,0,3,0.0,0.0,0.0,0.0,flat,0.0,244
+cool math,0,6,0.0,0.002008,0.0,0.0,flat,0.0,245
+cool math chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,246
+cool math game,0,3,0.0,0.0,0.0,0.0,flat,0.0,247
+cool math games chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,248
+cool math games run,0,6,0.0,0.0,0.0,0.0,flat,0.0,249
+cool math games run 3,0,3,0.0,0.0,0.0,0.0,flat,0.0,250
+cool mist humidifier,0,3,0.0,0.0,0.0,0.0,flat,0.0,251
+cool pictures,0,3,0.0,0.0,0.0,0.0,flat,0.0,252
+cool springs galleria,0,3,0.0,0.0,0.0,0.0,flat,0.0,253
+cool springs mall,0,3,0.0,0.0,0.0,0.0,flat,0.0,254
+cool stuff,0,3,0.0,0.0,0.0,0.0,flat,0.0,255
+cool wallpapers,0,3,0.0,0.0,0.0,0.0,flat,0.0,256
+cool water cologne,0,3,0.0,0.0,0.0,0.0,flat,0.0,257
+cool whip,0,3,0.0,0.0,0.0,0.0,flat,0.0,258
+cool whip cookies,0,3,0.0,0.0,0.0,0.0,flat,0.0,259
+cool words,0,3,0.0,0.0,0.0,0.0,flat,0.0,260
+cool world,0,3,0.0,0.0,0.0,0.0,flat,0.0,261
+coolmath,0,3,0.0,0.0,0.0,0.0,flat,0.0,262
+costco mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,263
+crazy games,0,6,0.0,0.010465,0.013158,0.012048,flat,0.0,264
+crazy math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,265
+crossword clue,0,6,0.0,0.013353,0.014925,0.012048,flat,0.0,266
+crossword free,0,3,0.0,0.0,0.0,0.0,flat,0.0,267
+crossword mini,0,3,0.0,0.0,0.0,0.0,flat,0.0,268
+crossword puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,269
+crossword puzzles,0,6,0.0,0.0,0.0,0.0,flat,0.0,270
+crossword washington post,0,3,0.0,0.0,0.0,0.0,flat,0.0,271
+crowdict,0,3,0.0,0.0,0.0,0.0,flat,0.0,272
+cute mahjong set,0,9,0.0,0.0,0.0,0.0,flat,0.0,273
+daily crossword,0,6,0.0,0.0,0.0,0.0,flat,0.0,274
+daily krillion,0,6,0.0,0.0,0.0,0.0,flat,0.0,275
+daily sudoku,0,12,0.0,0.0,0.0,0.0,flat,0.0,276
+dc baseball team,0,3,0.0,0.0,0.0,0.0,flat,0.0,277
+delisted games,0,9,0.0,0.0,0.0,0.0,flat,0.0,278
+dinosaur game,0,9,0.0,0.0,0.0,0.0,flat,0.0,279
+district 4 hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,280
+district 5 hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,281
+district 6 hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,282
+diy website crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,283
+doodle,0,3,0.0,0.011939,0.013158,0.012658,flat,0.0,284
+doodle baseball,0,6,0.0,0.0,0.0,0.0,flat,0.0,285
+doomscrolling krillion,0,6,0.0,0.0,0.0,0.0,flat,0.0,286
+drug of forgetfulness crossword,0,6,0.0,0.0,0.0,0.0,flat,0.0,287
+duke basketball,0,3,0.0,0.004902,0.0,0.014706,rising,0.0,288
+duolingo,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,289
+duolingo chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,290
+eagles game,0,3,0.0,0.0,0.0,0.0,flat,0.0,291
+easy sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,292
+easy sudoku puzzles,0,6,0.0,0.0,0.0,0.0,flat,0.0,293
+epic games,0,6,0.0,0.0107,0.013158,0.014706,flat,0.0,294
+esquire,0,3,0.0,0.0,0.0,0.0,flat,0.0,295
+explain the origin and meaning of the krillion phrase and meme,0,3,0.0,0.0,0.0,0.0,flat,0.0,296
+fantasy football,0,3,0.0,0.01368,0.012048,0.014706,rising,0.0,297
+fide chess world championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,298
+florida basketball,0,3,0.0,0.0,0.0,0.0,flat,0.0,299
+football game today,0,3,0.0,0.004902,0.0,0.014706,rising,0.0,300
+football games on today,0,6,0.0,0.004939,0.014925,0.014706,flat,0.0,301
+football games today college,0,6,0.0,0.004939,0.014925,0.014706,flat,0.0,302
+football games today nfl,0,5,0.0,0.002985,0.014925,0.0,declining,0.0,303
+football games today on tv,0,5,0.0,0.0,0.0,0.0,flat,0.0,304
+football krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,305
+football on today,0,2,0.0,0.007353,0.0,0.014706,rising,0.0,306
+football on tv today,0,2,0.0,0.0,0.0,0.0,flat,0.0,307
+football schedule today,0,2,0.0,0.0,0.0,0.0,flat,0.0,308
+football scores today,0,2,0.0,0.0,0.0,0.0,flat,0.0,309
+football today nfl,0,2,0.0,0.007353,0.0,0.014706,rising,0.0,310
+football tonight,0,2,0.0,0.014496,0.014286,0.014706,flat,0.0,311
+fortillion,0,2,0.0,0.0,0.0,0.0,flat,0.0,312
+fortnite krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,313
+four are built in a game of mahjong,0,5,0.0,0.0,0.0,0.0,flat,0.0,314
+frat krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,315
+free chess,0,11,0.0,0.0,0.0,0.0,flat,0.0,316
+free classic solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,317
+free crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,318
+free crossword puzzles,0,5,0.0,0.0,0.0,0.0,flat,0.0,319
+free mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,320
+free mahjong online,0,2,0.0,0.0,0.0,0.0,flat,0.0,321
+free math games,0,5,0.0,0.0,0.0,0.0,flat,0.0,322
+free online mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,323
+free online solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,324
+free online sudoku,0,5,0.0,0.0,0.0,0.0,flat,0.0,325
+free solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,326
+free solitaire game,0,6,0.0,0.0,0.0,0.0,flat,0.0,327
+free solitaire games,0,3,0.0,0.0,0.0,0.0,flat,0.0,328
+free spider solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,329
+free sudoku,0,11,0.0,0.0,0.0,0.0,flat,0.0,330
+freecell,0,8,0.0,0.0,0.0,0.0,flat,0.0,331
+freecell solitaire,0,11,0.0,0.0,0.0,0.0,flat,0.0,332
+french kings crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,333
+friday nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,334
+frye,0,5,0.0,0.0,0.0,0.0,flat,0.0,335
+frye definition,0,5,0.0,0.0,0.0,0.0,flat,0.0,336
+frye meaning,0,5,0.0,0.0,0.0,0.0,flat,0.0,337
+fun games,0,2,0.0,0.0,0.0,0.0,flat,0.0,338
+fun math games,0,5,0.0,0.0,0.0,0.0,flat,0.0,339
+funbrain chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,340
+game 9 world chess championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,341
+game awards,0,2,0.0,0.0,0.0,0.0,flat,0.0,342
+game awards 2026,0,2,0.0,0.0,0.0,0.0,flat,0.0,343
+game of the year 2026,0,2,0.0,0.0,0.0,0.0,flat,0.0,344
+game of thrones,0,2,0.0,0.014496,0.014286,0.014706,flat,0.0,345
+games like krillion,0,2,0.0,0.0,0.0,0.0,flat,0.0,346
+games on today,0,5,0.0,0.008945,0.016129,0.014706,flat,0.0,347
+games to play,0,8,0.0,0.013378,0.013158,0.014706,flat,0.0,348
+geography krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,349
+georgia football,0,2,0.0,0.007353,0.0,0.014706,rising,0.0,350
+georgia southern football,0,2,0.0,0.0,0.0,0.0,flat,0.0,351
+gifts for mahjong lovers,0,5,0.0,0.0,0.0,0.0,flat,0.0,352
+glimmer hunger games,0,2,0.0,0.0,0.0,0.0,flat,0.0,353
+google baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,354
+google baseball doodle,0,5,0.0,0.0,0.0,0.0,flat,0.0,355
+google baseball game,0,6,0.0,0.0,0.0,0.0,flat,0.0,356
+google chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,357
+google doodle,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,358
+google doodle baseball,0,3,0.0,0.0,0.0,0.0,flat,0.0,359
+google doodle games,0,3,0.0,0.0,0.0,0.0,flat,0.0,360
+google doodle snake game,0,3,0.0,0.0,0.0,0.0,flat,0.0,361
+google game,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,362
+google game snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,363
+google games baseball,0,5,0.0,0.0,0.0,0.0,flat,0.0,364
+google games snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,365
+google snake,0,3,0.0,0.004444,0.013333,0.0,declining,0.0,366
+google snake game play,0,2,0.0,0.0,0.0,0.0,flat,0.0,367
+google solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,368
+google solitaire full screen,0,3,0.0,0.0,0.0,0.0,flat,0.0,369
+gotham chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,370
+great minds,0,5,0.0,0.0,0.0,0.0,flat,0.0,371
+hard sudoku,0,5,0.0,0.0,0.0,0.0,flat,0.0,372
+harry potter chess set,0,6,0.0,0.0,0.0,0.0,flat,0.0,373
+hatred nyt crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,374
+haymitch,0,6,0.0,0.0,0.0,0.0,flat,0.0,375
+haymitch hunger games,0,5,0.0,0.0,0.0,0.0,flat,0.0,376
+hierophant,0,3,0.0,0.0,0.0,0.0,flat,0.0,377
+hints for connections,0,8,0.0,0.0,0.0,0.0,flat,0.0,378
+hooda math,0,3,0.0,0.0,0.0,0.0,flat,0.0,379
+hooda math games,0,5,0.0,0.0,0.0,0.0,flat,0.0,380
+how long is hunger games sunrise on the reaping,0,3,0.0,0.0,0.0,0.0,flat,0.0,381
+how long is the hunger games movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,382
+how long is the new hunger games movie,0,6,0.0,0.0,0.0,0.0,flat,0.0,383
+how many hunger games movies are there,0,6,0.0,0.0,0.0,0.0,flat,0.0,384
+how to play chess,0,11,0.0,0.0,0.0,0.0,flat,0.0,385
+how to play mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,386
+how to play mahjong with 2 players,0,5,0.0,0.0,0.0,0.0,flat,0.0,387
+how to play sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,388
+how to play sudoku for beginners,0,2,0.0,0.0,0.0,0.0,flat,0.0,389
+how to set up solitaire,0,11,0.0,0.0,0.0,0.0,flat,0.0,390
+how to watch nfl games today,0,2,0.0,0.0,0.0,0.0,flat,0.0,391
+hunger games 2023,0,6,0.0,0.0,0.0,0.0,flat,0.0,392
+hunger games 2026,0,5,0.0,0.0,0.0,0.0,flat,0.0,393
+hunger games 6 film collection,0,2,0.0,0.0,0.0,0.0,flat,0.0,394
+hunger games ballad of songbirds and snakes,0,3,0.0,0.0,0.0,0.0,flat,0.0,395
+hunger games book,0,5,0.0,0.0,0.0,0.0,flat,0.0,396
+hunger games book set,0,5,0.0,0.0,0.0,0.0,flat,0.0,397
+hunger games books,0,5,0.0,0.0,0.0,0.0,flat,0.0,398
+hunger games cast,0,8,0.0,0.0,0.0,0.0,flat,0.0,399
+hunger games catching fire,0,6,0.0,0.0,0.0,0.0,flat,0.0,400
+hunger games district quiz,0,5,0.0,0.0,0.0,0.0,flat,0.0,401
+hunger games districts,0,2,0.0,0.0,0.0,0.0,flat,0.0,402
+hunger games in order,0,8,0.0,0.0,0.0,0.0,flat,0.0,403
+hunger games krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,404
+hunger games mockingjay,0,2,0.0,0.0,0.0,0.0,flat,0.0,405
+hunger games mockingjay part 2,0,2,0.0,0.0,0.0,0.0,flat,0.0,406
+hunger games movie,0,8,0.0,0.001645,0.013158,0.0,declining,0.0,407
+hunger games movies,0,8,0.0,0.001645,0.013158,0.0,declining,0.0,408
+hunger games movies in order,0,8,0.0,0.0,0.0,0.0,flat,0.0,409
+hunger games new,0,3,0.0,0.0,0.0,0.0,flat,0.0,410
+hunger games new movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,411
+hunger games order,0,5,0.0,0.0,0.0,0.0,flat,0.0,412
+hunger games prequel dropped theaters,0,5,0.0,0.0,0.0,0.0,flat,0.0,413
+hunger games prequel theater drop,0,5,0.0,0.0,0.0,0.0,flat,0.0,414
+hunger games showtimes,0,3,0.0,0.0,0.0,0.0,flat,0.0,415
+hunger games simulator,0,2,0.0,0.0,0.0,0.0,flat,0.0,416
+hunger games songbirds and snakes,0,8,0.0,0.0,0.0,0.0,flat,0.0,417
+hunger games streaming,0,5,0.0,0.0,0.0,0.0,flat,0.0,418
+hunger games sunrise on the reaping,0,8,0.0,0.006519,0.013158,0.014706,flat,0.0,419
+hunger games sunrise on the reaping cast,0,6,0.0,0.0,0.0,0.0,flat,0.0,420
+hunger games sunrise on the reaping showtimes,0,6,0.0,0.0,0.0,0.0,flat,0.0,421
+hunger games sunrise on the reaping where to watch,0,2,0.0,0.0,0.0,0.0,flat,0.0,422
+hunger games where to watch,0,5,0.0,0.0,0.0,0.0,flat,0.0,423
+hunger sunrise on the reaping,0,8,0.0,0.006519,0.013158,0.014706,flat,0.0,424
+i hate chess,0,5,0.0,0.0,0.0,0.0,flat,0.0,425
+illinois basketball,0,2,0.0,0.007143,0.014286,0.0,declining,0.0,426
+indiana basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,427
+indiana football,0,2,0.0,0.0,0.0,0.0,flat,0.0,428
+iowa basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,429
+iowa football,0,2,0.0,0.007353,0.0,0.014706,rising,0.0,430
+is sudoku good for your brain,0,2,0.0,0.0,0.0,0.0,flat,0.0,431
+is there any college football games on today,0,2,0.0,0.0,0.0,0.0,flat,0.0,432
+is there any football games on today,0,5,0.0,0.0,0.0,0.0,flat,0.0,433
+is there any nfl games on today,0,2,0.0,0.0,0.0,0.0,flat,0.0,434
+is there football on today,0,2,0.0,0.0,0.0,0.0,flat,0.0,435
+iso basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,436
+iu basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,437
+jinx,0,5,0.0,0.0,0.0,0.0,flat,0.0,438
+jinx meaning,0,5,0.0,0.0,0.0,0.0,flat,0.0,439
+jinxed,0,5,0.0,0.0,0.0,0.0,flat,0.0,440
+jinxed game,0,2,0.0,0.0,0.0,0.0,flat,0.0,441
+jonathan adler mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,442
+kabloom,0,5,0.0,0.0,0.0,0.0,flat,0.0,443
+katniss,0,5,0.0,0.0,0.0,0.0,flat,0.0,444
+kegillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,445
+keillion,0,2,0.0,0.0,0.0,0.0,flat,0.0,446
+kentucky basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,447
+kentucky wildcats men's basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,448
+killer sudoku,0,11,0.0,0.0,0.0,0.0,flat,0.0,449
+klondike solitaire,0,11,0.0,0.0,0.0,0.0,flat,0.0,450
+knitting needles,0,5,0.0,0.0,0.0,0.0,flat,0.0,451
+krillion answers,0,5,0.0,0.0,0.0,0.0,flat,0.0,452
+krillion answers today,0,5,0.0,0.0,0.0,0.0,flat,0.0,453
+krillion but endless,0,2,0.0,0.0,0.0,0.0,flat,0.0,454
+krillion free,0,5,0.0,0.0,0.0,0.0,flat,0.0,455
+krillion game,0,5,0.0,0.004423,0.0,0.0,flat,0.0,456
+krillion games,0,5,0.0,0.0,0.0,0.0,flat,0.0,457
+krillion io,0,5,0.0,0.0,0.0,0.0,flat,0.0,458
+krillion like games,0,3,0.0,0.0,0.0,0.0,flat,0.0,459
+krillion today,0,2,0.0,0.0,0.0,0.0,flat,0.0,460
+krillion unlimited,0,2,0.0,0.014496,0.014286,0.014706,flat,0.0,461
+krillion unlimited free,0,2,0.0,0.0,0.0,0.0,flat,0.0,462
+krillion.ca,0,5,0.0,0.0,0.0,0.0,flat,0.0,463
+la crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,464
+la times crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,465
+lambda,0,3,0.0,0.0,0.0,0.0,flat,0.0,466
+land of mahjong,0,5,0.0,0.0,0.0,0.0,flat,0.0,467
+lego chess set,0,3,0.0,0.0,0.0,0.0,flat,0.0,468
+ll cool j,0,2,0.0,0.0,0.0,0.0,flat,0.0,469
+louisville basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,470
+low bar nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,471
+lsu basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,472
+magnet chess,0,8,0.0,0.0,0.0,0.0,flat,0.0,473
+magnet chess game,0,5,0.0,0.0,0.0,0.0,flat,0.0,474
+magnetic chess game,0,5,0.0,0.0,0.0,0.0,flat,0.0,475
+mags hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,476
+mahjong 2027 card,0,2,0.0,0.0,0.0,0.0,flat,0.0,477
+mahjong accessories,0,6,0.0,0.0,0.0,0.0,flat,0.0,478
+mahjong bag,0,6,0.0,0.0,0.0,0.0,flat,0.0,479
+mahjong card,0,11,0.0,0.0,0.0,0.0,flat,0.0,480
+mahjong card 2026 pdf,0,3,0.0,0.0,0.0,0.0,flat,0.0,481
+mahjong cards,0,3,0.0,0.0,0.0,0.0,flat,0.0,482
+mahjong christmas ornament,0,3,0.0,0.0,0.0,0.0,flat,0.0,483
+mahjong free,0,2,0.0,0.0,0.0,0.0,flat,0.0,484
+mahjong free online,0,6,0.0,0.0,0.0,0.0,flat,0.0,485
+mahjong game,0,11,0.0,0.0,0.0,0.0,flat,0.0,486
+mahjong games,0,11,0.0,0.0,0.0,0.0,flat,0.0,487
+mahjong gift ideas,0,11,0.0,0.0,0.0,0.0,flat,0.0,488
+mahjong gifts,0,11,0.0,0.0,0.0,0.0,flat,0.0,489
+mahjong gifts for women,0,9,0.0,0.0,0.0,0.0,flat,0.0,490
+mahjong how to play,0,8,0.0,0.0,0.0,0.0,flat,0.0,491
+mahjong mat,0,11,0.0,0.0,0.0,0.0,flat,0.0,492
+mahjong near me,0,11,0.0,0.0,0.0,0.0,flat,0.0,493
+mahjong online,0,9,0.0,0.0,0.0,0.0,flat,0.0,494
+mahjong ornament,0,9,0.0,0.0,0.0,0.0,flat,0.0,495
+mahjong pajamas,0,6,0.0,0.0,0.0,0.0,flat,0.0,496
+mahjong racks,0,9,0.0,0.0,0.0,0.0,flat,0.0,497
+mahjong rules,0,2,0.0,0.0,0.0,0.0,flat,0.0,498
+mahjong set,0,11,0.0,0.0,0.0,0.0,flat,0.0,499
+mahjong set near me,0,2,0.0,0.0,0.0,0.0,flat,0.0,500
+mahjong sets,0,11,0.0,0.0,0.0,0.0,flat,0.0,501
+mahjong solitaire,0,11,0.0,0.0,0.0,0.0,flat,0.0,502
+mahjong studios,0,3,0.0,0.0,0.0,0.0,flat,0.0,503
+mahjong table,0,11,0.0,0.0,0.0,0.0,flat,0.0,504
+mahjong tiles,0,11,0.0,0.0,0.0,0.0,flat,0.0,505
+mahjong tiles meaning,0,5,0.0,0.0,0.0,0.0,flat,0.0,506
+mahjong tiles set,0,3,0.0,0.0,0.0,0.0,flat,0.0,507
+maison lude mahjong,0,6,0.0,0.0,0.0,0.0,flat,0.0,508
+maison lude mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,509
+major league baseball,0,2,0.0,0.0,0.0,0.0,flat,0.0,510
+manticore,0,5,0.0,0.0,0.0,0.0,flat,0.0,511
+manticore meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,512
+marvel krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,513
+math cool games,0,2,0.0,0.0,0.0,0.0,flat,0.0,514
+math game,0,2,0.0,0.0,0.0,0.0,flat,0.0,515
+math games for kids,0,5,0.0,0.0,0.0,0.0,flat,0.0,516
+math games online,0,5,0.0,0.0,0.0,0.0,flat,0.0,517
+math playground,0,3,0.0,0.0,0.0,0.0,flat,0.0,518
+math playground games,0,5,0.0,0.0,0.0,0.0,flat,0.0,519
+medical krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,520
+medrare,0,5,0.0,0.0,0.0,0.0,flat,0.0,521
+merit mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,522
+michigan basketball,0,2,0.0,0.0,0.0,0.0,flat,0.0,523
+michigan football,0,2,0.0,0.0,0.0,0.0,flat,0.0,524
+michigan football news,0,2,0.0,0.0,0.0,0.0,flat,0.0,525
+midi crossword,0,5,0.0,0.0,0.0,0.0,flat,0.0,526
+mike phillips baseball,0,5,0.0,0.0,0.0,0.0,flat,0.0,527
+minecraft krillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,528
+mineillion,0,5,0.0,0.0,0.0,0.0,flat,0.0,529
+minellion,0,4,0.0,0.0,0.0,0.0,flat,0.0,530
+minesweeper,0,4,0.0,0.003333,0.013333,0.0,declining,0.0,531
+mini crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,532
+mini crossword nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,533
+missive,0,3,0.0,0.0,0.0,0.0,flat,0.0,534
+missouri farmhouse vintage baseball cards,0,3,0.0,0.0,0.0,0.0,flat,0.0,535
+mittens chess,0,4,0.0,0.0,0.0,0.0,flat,0.0,536
+mlb baseball lockout,0,7,0.0,0.0,0.0,0.0,flat,0.0,537
+mockingjay part 2,0,1,0.0,0.0,0.0,0.0,flat,0.0,538
+modicum,0,3,0.0,0.0,0.0,0.0,flat,0.0,539
+monday night football,0,1,0.0,0.0,0.0,0.0,flat,0.0,540
+montana state football,0,1,0.0,0.0,0.0,0.0,flat,0.0,541
+movie krillion,0,4,0.0,0.0,0.0,0.0,flat,0.0,542
+mr cool,0,1,0.0,0.0,0.0,0.0,flat,0.0,543
+mr cool monoblock,0,1,0.0,0.0,0.0,0.0,flat,0.0,544
+murder sudoku,0,1,0.0,0.0,0.0,0.0,flat,0.0,545
+murdoku,0,1,0.0,0.0,0.0,0.0,flat,0.0,546
+national mahjong league 2027 card,0,3,0.0,0.0,0.0,0.0,flat,0.0,547
+nba games today,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,548
+nba games today today,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,549
+nba today,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,550
+nba today games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,551
+ncaa basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,552
+ncaa games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,553
+ncaa mens basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,554
+ncaa volleyball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,555
+new hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,556
+new york times,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,557
+new york times connections,0,6,0.0,0.0,0.0,0.0,flat,0.0,558
+new york times crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,559
+new york times sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,560
+nfl christmas games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,561
+nfl christmas games 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,562
+nfl football games,0,3,0.0,0.003509,0.0,0.010526,rising,0.0,563
+nfl football games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,564
+nfl games on thanksgiving,0,3,0.0,0.0,0.0,0.0,flat,0.0,565
+nfl games on today,0,3,0.0,0.0,0.0,0.0,flat,0.0,566
+nfl games on tv today,0,3,0.0,0.0,0.0,0.0,flat,0.0,567
+nfl games schedule,0,3,0.0,0.0,0.0,0.0,flat,0.0,568
+nfl games sunday,0,3,0.0,0.0,0.0,0.0,flat,0.0,569
+nfl games this week,0,3,0.0,0.0,0.0,0.0,flat,0.0,570
+nfl games today on tv,0,3,0.0,0.0,0.0,0.0,flat,0.0,571
+nfl games today this weekend,0,3,0.0,0.0,0.0,0.0,flat,0.0,572
+nfl games tomorrow,0,3,0.0,0.0,0.0,0.0,flat,0.0,573
+nfl games tonight,0,3,0.0,0.0,0.0,0.0,flat,0.0,574
+nfl krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,575
+nfl saturday games,0,3,0.0,0.0,0.0,0.0,flat,0.0,576
+noillirk,0,3,0.0,0.0,0.0,0.0,flat,0.0,577
+nu meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,578
+ny connections,0,3,0.0,0.0,0.0,0.0,flat,0.0,579
+nyt connections,0,3,0.0,0.012125,0.014085,0.010526,declining,0.0,580
+nyt connections hint,0,6,0.0,0.0,0.0,0.0,flat,0.0,581
+nyt connections hints,0,6,0.0,0.0,0.0,0.0,flat,0.0,582
+nyt crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,583
+nyt crossword answers,0,3,0.0,0.0,0.0,0.0,flat,0.0,584
+nyt crossword today,0,3,0.0,0.0,0.0,0.0,flat,0.0,585
+nyt mini,0,3,0.0,0.0,0.0,0.0,flat,0.0,586
+nyt sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,587
+nyt sudoku easy,0,3,0.0,0.0,0.0,0.0,flat,0.0,588
+nyt sudoku medium,0,3,0.0,0.0,0.0,0.0,flat,0.0,589
+nyt wordle,0,6,0.0,0.012032,0.013158,0.010526,declining,0.0,590
+nytimes sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,591
+oberman,0,3,0.0,0.0,0.0,0.0,flat,0.0,592
+oh my mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,593
+omit,0,3,0.0,0.0,0.0,0.0,flat,0.0,594
+omit meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,595
+one in a krillion,0,3,0.0,0.012163,0.014085,0.010638,declining,0.0,596
+one in a krillion answers today,0,3,0.0,0.0,0.0,0.0,flat,0.0,597
+one in a krillion game,0,3,0.0,0.0,0.0,0.0,flat,0.0,598
+one in krillion,0,3,0.0,0.012163,0.014085,0.010638,declining,0.0,599
+online chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,600
+online crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,601
+online crossword puzzles,0,3,0.0,0.0,0.0,0.0,flat,0.0,602
+online games,0,6,0.0,0.01207,0.013158,0.010753,flat,0.0,603
+online solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,604
+online sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,605
+opposite krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,606
+ovo game,0,3,0.0,0.0,0.0,0.0,flat,0.0,607
+palo santo,0,3,0.0,0.0,0.0,0.0,flat,0.0,608
+panache hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,609
+parabola,0,3,0.0,0.0,0.0,0.0,flat,0.0,610
+parcells,0,3,0.0,0.0,0.0,0.0,flat,0.0,611
+party app crossword,0,3,0.0,0.0,0.0,0.0,flat,0.0,612
+peahen,0,3,0.0,0.0,0.0,0.0,flat,0.0,613
+peplum,0,3,0.0,0.0,0.0,0.0,flat,0.0,614
+play chess,0,9,0.0,0.0,0.0,0.0,flat,0.0,615
+play free solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,616
+play mahjong,0,9,0.0,0.0,0.0,0.0,flat,0.0,617
+play snake,0,3,0.0,0.0,0.0,0.0,flat,0.0,618
+play solitaire,0,6,0.0,0.0,0.0,0.0,flat,0.0,619
+play solitaire free,0,6,0.0,0.0,0.0,0.0,flat,0.0,620
+play sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,621
+playoff games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,622
+pleasedontban chess com,0,3,0.0,0.0,0.0,0.0,flat,0.0,623
+plotz,0,3,0.0,0.0,0.0,0.0,flat,0.0,624
+plutarch hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,625
+pocket sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,626
+printable sudoku,0,9,0.0,0.0,0.0,0.0,flat,0.0,627
+ps5 games,0,3,0.0,0.004386,0.013158,0.0,declining,0.0,628
+puzzles,0,3,0.0,0.012201,0.014085,0.010753,declining,0.0,629
+rawlings baseball gloves,0,3,0.0,0.0,0.0,0.0,flat,0.0,630
+redrum,0,3,0.0,0.0,0.0,0.0,flat,0.0,631
+redrum meaning,0,3,0.0,0.0,0.0,0.0,flat,0.0,632
+ricochet rapper,0,3,0.0,0.0,0.0,0.0,flat,0.0,633
+run 3 cool math games,0,3,0.0,0.0,0.0,0.0,flat,0.0,634
+scratch games,0,3,0.0,0.0,0.0,0.0,flat,0.0,635
+silka hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,636
+snake apple game,0,9,0.0,0.0,0.0,0.0,flat,0.0,637
+snake game google doodle,0,3,0.0,0.0,0.0,0.0,flat,0.0,638
+snake game io,0,9,0.0,0.0,0.0,0.0,flat,0.0,639
+snake game online,0,9,0.0,0.0,0.0,0.0,flat,0.0,640
+snake games,0,6,0.0,0.0,0.0,0.0,flat,0.0,641
+snake google game,0,6,0.0,0.0,0.0,0.0,flat,0.0,642
+snake io,0,6,0.0,0.0,0.0,0.0,flat,0.0,643
+snake the game,0,3,0.0,0.0,0.0,0.0,flat,0.0,644
+snake.io,0,3,0.0,0.0,0.0,0.0,flat,0.0,645
+snakes,0,3,0.0,0.013255,0.012346,0.014085,flat,0.0,646
+snow hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,647
+snow rider,0,3,0.0,0.0,0.0,0.0,flat,0.0,648
+snow rider 3d,0,3,0.0,0.0,0.0,0.0,flat,0.0,649
+soccer games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,650
+solitaire 247,0,6,0.0,0.0,0.0,0.0,flat,0.0,651
+solitaire clothing,0,3,0.0,0.0,0.0,0.0,flat,0.0,652
+solitaire for free,0,6,0.0,0.0,0.0,0.0,flat,0.0,653
+solitaire free,0,3,0.0,0.0,0.0,0.0,flat,0.0,654
+solitaire game,0,9,0.0,0.0,0.0,0.0,flat,0.0,655
+solitaire game free,0,3,0.0,0.0,0.0,0.0,flat,0.0,656
+solitaire games,0,9,0.0,0.0,0.0,0.0,flat,0.0,657
+solitaire games free,0,6,0.0,0.0,0.0,0.0,flat,0.0,658
+solitaire google,0,3,0.0,0.0,0.0,0.0,flat,0.0,659
+solitaire online,0,3,0.0,0.0,0.0,0.0,flat,0.0,660
+solitaire online free,0,6,0.0,0.0,0.0,0.0,flat,0.0,661
+solitaire play,0,3,0.0,0.0,0.0,0.0,flat,0.0,662
+solitaire ring,0,9,0.0,0.0,0.0,0.0,flat,0.0,663
+solitaire set up,0,3,0.0,0.0,0.0,0.0,flat,0.0,664
+solitaire spider,0,9,0.0,0.0,0.0,0.0,flat,0.0,665
+solitare,0,3,0.0,0.0,0.0,0.0,flat,0.0,666
+spelling bee nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,667
+spider solitaire free,0,3,0.0,0.0,0.0,0.0,flat,0.0,668
+spoonerism,0,3,0.0,0.0,0.0,0.0,flat,0.0,669
+sports connections,0,3,0.0,0.0,0.0,0.0,flat,0.0,670
+sports krillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,671
+squillion,0,3,0.0,0.0,0.0,0.0,flat,0.0,672
+strands hint,0,6,0.0,0.0,0.0,0.0,flat,0.0,673
+strands today,0,3,0.0,0.0,0.0,0.0,flat,0.0,674
+stuttgarter,0,3,0.0,0.0,0.0,0.0,flat,0.0,675
+sudoku,0,25,0.0,0.006777,0.012346,0.0,declining,0.0,676
+sudoku 247,0,3,0.0,0.0,0.0,0.0,flat,0.0,677
+sudoku book,0,5,0.0,0.0,0.0,0.0,flat,0.0,678
+sudoku books,0,8,0.0,0.0,0.0,0.0,flat,0.0,679
+sudoku coach,0,5,0.0,0.0,0.0,0.0,flat,0.0,680
+sudoku easy,0,2,0.0,0.0,0.0,0.0,flat,0.0,681
+sudoku extreme online free,0,3,0.0,0.0,0.0,0.0,flat,0.0,682
+sudoku free online,0,6,0.0,0.0,0.0,0.0,flat,0.0,683
+sudoku game,0,8,0.0,0.0,0.0,0.0,flat,0.0,684
+sudoku games,0,7,0.0,0.0,0.0,0.0,flat,0.0,685
+sudoku hard,0,6,0.0,0.0,0.0,0.0,flat,0.0,686
+sudoku how to play,0,3,0.0,0.0,0.0,0.0,flat,0.0,687
+sudoku medium,0,6,0.0,0.0,0.0,0.0,flat,0.0,688
+sudoku new york times,0,3,0.0,0.0,0.0,0.0,flat,0.0,689
+sudoku new york times number puzzles — the new york times,0,3,0.0,0.0,0.0,0.0,flat,0.0,690
+sudoku nyt,0,3,0.0,0.0,0.0,0.0,flat,0.0,691
+sudoku online,0,4,0.0,0.0,0.0,0.0,flat,0.0,692
+sudoku puzzle,0,6,0.0,0.0,0.0,0.0,flat,0.0,693
+sudoku puzzles,0,7,0.0,0.0,0.0,0.0,flat,0.0,694
+sudoku techniques,0,3,0.0,0.0,0.0,0.0,flat,0.0,695
+suduko,0,3,0.0,0.0,0.0,0.0,flat,0.0,696
+sunrise on the reaping,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,697
+sunrise on the reaping cast,0,3,0.0,0.0,0.0,0.0,flat,0.0,698
+superhardalgebraproblems,0,3,0.0,0.0,0.0,0.0,flat,0.0,699
+tapirs,0,1,0.0,0.0,0.0,0.0,flat,0.0,700
+target mahjong set,0,3,0.0,0.0,0.0,0.0,flat,0.0,701
+thanksgiving football games,0,6,0.0,0.0,0.0,0.0,flat,0.0,702
+thanksgiving games nfl,0,3,0.0,0.0,0.0,0.0,flat,0.0,703
+thanksgiving mahjong,0,6,0.0,0.0,0.0,0.0,flat,0.0,704
+the hunger games cast,0,1,0.0,0.0,0.0,0.0,flat,0.0,705
+the hunger games movie,0,3,0.0,0.0,0.0,0.0,flat,0.0,706
+the hunger games movies,0,1,0.0,0.0,0.0,0.0,flat,0.0,707
+the hunger games sunrise on the reaping,0,4,0.0,0.0,0.0,0.0,flat,0.0,708
+the hunger games sunrise on the reaping cast,0,3,0.0,0.0,0.0,0.0,flat,0.0,709
+the hunger games sunrise on the reaping showtimes,0,3,0.0,0.0,0.0,0.0,flat,0.0,710
+the hunger sunrise on the reaping,0,1,0.0,0.0,0.0,0.0,flat,0.0,711
+the krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,712
+the mahjong,0,7,0.0,0.0,0.0,0.0,flat,0.0,713
+the snake game,0,6,0.0,0.0,0.0,0.0,flat,0.0,714
+tigris hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,715
+titus hunger games,0,1,0.0,0.0,0.0,0.0,flat,0.0,716
+todays connections,0,4,0.0,0.0,0.0,0.0,flat,0.0,717
+todays nfl games,0,3,0.0,0.0,0.0,0.0,flat,0.0,718
+topps,0,3,0.0,0.013677,0.012987,0.015385,flat,0.0,719
+topps baseball cards,0,4,0.0,0.0,0.0,0.0,flat,0.0,720
+topps chrome baseball 2026,0,4,0.0,0.0,0.0,0.0,flat,0.0,721
+topps chrome update baseball 2026,0,3,0.0,0.0,0.0,0.0,flat,0.0,722
+total chess world championship,0,3,0.0,0.0,0.0,0.0,flat,0.0,723
+unblemished nyt crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,724
+unkrillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,725
+unlimited krillion,0,3,0.0,0.013468,0.012821,0.012658,flat,0.0,726
+usa crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,727
+usa today crossword,0,1,0.0,0.0,0.0,0.0,flat,0.0,728
+vita mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,729
+volleyball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,730
+web sudoku,0,3,0.0,0.0,0.0,0.0,flat,0.0,731
+wellie hunger games,0,3,0.0,0.0,0.0,0.0,flat,0.0,732
+what football games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,733
+what games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,734
+what is a lockout in baseball,0,4,0.0,0.0,0.0,0.0,flat,0.0,735
+what is chess pie,0,3,0.0,0.0,0.0,0.0,flat,0.0,736
+what is krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,737
+what is mahjong,0,7,0.0,0.0,0.0,0.0,flat,0.0,738
+what is sudoku,0,1,0.0,0.0,0.0,0.0,flat,0.0,739
+what nfl games are on today,0,1,0.0,0.012821,0.012821,0.012821,flat,0.0,740
+where to watch hunger games,0,4,0.0,0.0,0.0,0.0,flat,0.0,741
+why are there nfl games today,0,1,0.0,0.0,0.0,0.0,flat,0.0,742
+why did bobby fischer hate chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,743
+will there be another hunger games book,0,3,0.0,0.0,0.0,0.0,flat,0.0,744
+wiress hunger games,0,6,0.0,0.0,0.0,0.0,flat,0.0,745
+women's college basketball games today,0,3,0.0,0.0,0.0,0.0,flat,0.0,746
+wonder woman foe,0,3,0.0,0.0,0.0,0.0,flat,0.0,747
+wordle hint today,0,1,0.0,0.0,0.0,0.0,flat,0.0,748
+wordle nyt,0,6,0.0,0.013572,0.012987,0.012658,flat,0.0,749
+world chess,0,3,0.0,0.0,0.0,0.0,flat,0.0,750
+world chess championship,0,6,0.0,0.0,0.0,0.0,flat,0.0,751
+world of solitaire,0,3,0.0,0.0,0.0,0.0,flat,0.0,752
+world solitaire,0,7,0.0,0.0,0.0,0.0,flat,0.0,753
+xavier taylor baseball accident,0,3,0.0,0.0,0.0,0.0,flat,0.0,754
+yellow mountain mahjong,0,3,0.0,0.0,0.0,0.0,flat,0.0,755
+zebra krillion,0,1,0.0,0.0,0.0,0.0,flat,0.0,756
+zorro,0,3,0.0,0.0,0.0,0.0,flat,0.0,757
